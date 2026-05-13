@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" /><meta http-equiv="X-Frame-Options" content="SAMEORIGIN" />
+  <title>Website, KI-Agent &amp; Betreuung | Angebote EWD Friedrichshafen</title>
+  <meta name="description" content="Website ab 990 €, optionaler KI-Agent ab 590 €, Betreuung ab 79 €/Monat. Klare Pakete ohne versteckte Kosten. Webagentur Friedrichshafen." />
+  <meta name="robots" content="index, follow" /><link rel="canonical" href="https://evowebdesign.de/angebote" />
+  <meta property="og:title" content="Webdesign Festpreise Friedrichshafen | EWD" />
+  <meta property="og:description" content="Festpreise, klarer Ablauf, keine versteckten Kosten." />
+  <meta property="og:type" content="website" /><meta property="og:image" content="https://evowebdesign.de/logo-nobg.png" />
+  <meta property="og:url" content="https://evowebdesign.de/angebote" /><meta property="og:locale" content="de_DE" />
+  <link rel="icon" href="favicon.ico" sizes="48x48" /><link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" /><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <meta name="theme-color" content="#3468F0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3.5rem}
+    .pc-shell{background:rgba(255,255,255,.025);border:1px solid var(--border);border-radius:var(--r-xl);padding:3px;position:relative;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+    .pc-shell:hover{transform:translateY(-4px);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+    .pc-shell.featured{border-color:rgba(52,104,240,.4);box-shadow:0 0 0 1px rgba(52,104,240,.2),0 20px 60px rgba(52,104,240,.15)}
+    .pc-badge{position:absolute;top:-.625rem;left:50%;transform:translateX(-50%);background:var(--blue);color:#fff;font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;padding:.3rem .9rem;border-radius:var(--r-pill);white-space:nowrap;z-index:2}
+    .pc-core{background:var(--surface);border-radius:calc(var(--r-xl) - 3px);padding:2rem;height:100%;display:flex;flex-direction:column;box-shadow:inset 0 1px 0 rgba(255,255,255,.055)}
+    .pc-shell.featured .pc-core{background:linear-gradient(160deg,rgba(52,104,240,.1) 0%,var(--surface) 50%)}
+    .pc-name{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--text-3);margin-bottom:.875rem}
+    .pc-price{display:flex;align-items:baseline;gap:.35rem;margin-bottom:.25rem}
+    .pc-price-num{font-size:2.4rem;font-weight:800;letter-spacing:-.04em}
+    .pc-price-label{font-size:.85rem;color:var(--text-3)}
+    .pc-desc{font-size:.85rem;color:var(--text-2);margin-bottom:1.5rem;min-height:2.8rem;line-height:1.55}
+    .pc-features{list-style:none;display:flex;flex-direction:column;gap:.625rem;margin-bottom:2rem;flex:1}
+    .pc-features li{display:flex;align-items:flex-start;gap:.6rem;font-size:.85rem;color:var(--text-2)}
+    .pc-features li::before{content:'✓';color:var(--blue);font-weight:700;flex-shrink:0;margin-top:.05rem}
+    .pc-features li.muted::before{color:var(--text-3)}.pc-features li.muted{color:var(--text-3)}
+    .pc-cta{width:100%;justify-content:center}
+    .extras-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:2.5rem}
+    .faq-cat{margin-bottom:2.5rem}
+    .faq-cat-title{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.15em;color:var(--text-3);margin-bottom:1.1rem;padding-bottom:.75rem;border-bottom:1px solid var(--border)}
+    @media(max-width:900px){.pricing-grid,.extras-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<a href="#main" class="skip">Zum Inhalt springen</a>
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true">
+  <button class="mobile-close" id="mobileClose" aria-label="Schließen">✕</button>
+  <a href="/">Startseite</a><a href="/leistungen">Leistungen</a><a href="/angebote" class="active">Angebote</a><a href="/projekte">Projekte</a><a href="/ueber-uns">Über uns</a>
+  <a href="/kostenlose-analyse" class="btn btn-primary btn-lg" style="margin-top:1rem">Kostenlose Analyse →</a>
+</div>
+<div class="wa"><a href="https://wa.me/491717031722?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20Ihre%20Webdesign-Leistungen." target="_blank" rel="noopener" aria-label="WhatsApp"><img src="icon-whatsapp.png" alt="WhatsApp" width="26" height="26" /></a></div>
+<header>
+  <nav class="nav-island" id="navIsland">
+    <a href="/" class="logo"><img src="logo-nobg.png" class="logo-mark" alt="EWD" width="36" height="36" /><span class="logo-name">EWD</span></a>
+    <ul class="nav-links"><li><a href="/leistungen">Leistungen</a></li><li><a href="/angebote" class="active">Angebote</a></li><li><a href="/projekte">Projekte</a></li><li><a href="/ueber-uns">Über uns</a></li><li><a href="/kontakt">Kontakt</a></li></ul>
+    <div class="nav-cta-wrap"><a href="/kostenlose-analyse" class="btn btn-primary">Kostenlose Analyse <span class="btn-icon">→</span></a></div>
+    <button class="hamburger" id="hamburger" aria-label="Menü" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+<main id="main">
+  <div class="page-hero wrap">
+    <span class="eyebrow">Festpreise · Bodensee</span>
+    <h1>Klare Preise.<br>Keine Überraschungen.</h1>
+    <p>Alle Pakete sind Festpreise – kein Stundensatz, keine Extrakosten. Sie wissen immer, was Sie bezahlen.</p>
+  </div>
+
+  <section style="padding:0 0 7rem;position:relative;z-index:2">
+    <div class="wrap">
+      <div class="pricing-grid">
+        <div class="pc-shell rv" data-d="1">
+          <div class="pc-core">
+            <div class="pc-name">Website</div>
+            <div class="pc-price"><span class="pc-price-num">990&nbsp;€</span><span class="pc-price-label">einmalig</span></div>
+            <p class="pc-desc">Professionelle Website für lokale Unternehmen. Fertig in 2–3 Wochen.</p>
+            <ul class="pc-features">
+              <li>Bis zu 5 Unterseiten</li><li>Mobiloptimiert &amp; schnell</li><li>SEO-Grundstruktur</li><li>Kontaktformular</li><li>Impressum &amp; Datenschutz</li><li>Google Maps Integration</li><li>1 Monat kostenloser Support</li>
+            </ul>
+            <a href="/kostenlose-analyse" class="btn btn-ghost pc-cta">Jetzt anfragen</a>
+          </div>
+        </div>
+        <div class="pc-shell featured rv" data-d="2">
+          <div class="pc-badge">Empfohlen</div>
+          <div class="pc-core">
+            <div class="pc-name">Website + KI-Agent</div>
+            <div class="pc-price"><span class="pc-price-num">1.490&nbsp;€</span><span class="pc-price-label">einmalig</span></div>
+            <p class="pc-desc">Website plus KI-Agent für automatisierte Kundenanfragen, 24/7.</p>
+            <ul class="pc-features">
+              <li>Alles aus dem Website-Paket</li><li>KI-Agent auf der Website</li><li>Automatische Lead-Qualifizierung</li><li>Terminbuchung optional</li><li>WhatsApp-Weiterleitung</li><li>Google Calendar Anbindung</li><li>3 Monate kostenloser Support</li>
+            </ul>
+            <a href="/kostenlose-analyse" class="btn btn-primary pc-cta">Jetzt anfragen <span class="btn-icon">→</span></a>
+          </div>
+        </div>
+        <div class="pc-shell rv" data-d="3">
+          <div class="pc-core">
+            <div class="pc-name">Betreuung &amp; Pflege</div>
+            <div class="pc-price"><span class="pc-price-num">79&nbsp;€</span><span class="pc-price-label">/Monat</span></div>
+            <p class="pc-desc">Hosting, Updates und Wartung. Monatlich kündbar, kein Jahresvertrag.</p>
+            <ul class="pc-features">
+              <li>Managed Hosting</li><li>SSL-Zertifikat inklusive</li><li>Regelmäßige Backups</li><li>Content-Aktualisierungen</li><li>Technischer Support</li><li class="muted">Kein Jahresvertrag</li><li class="muted">Monatlich kündbar</li>
+            </ul>
+            <a href="/kostenlose-analyse" class="btn btn-ghost pc-cta">Jetzt anfragen</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:0 0 7rem;position:relative;z-index:2">
+    <div class="wrap">
+      <div class="section-header rv"><span class="eyebrow">Einmalige Extras</span><h2 style="margin-top:1rem">Optional hinzufügbar.</h2><p>Erweitern Sie Ihr Paket – einmalig buchbar, kein Abo.</p></div>
+      <div class="extras-grid">
+        <div class="card-shell rv" data-d="1"><div class="card-core"><div class="card-icon">🖋️</div><h3 class="card-h">Logo &amp; Texterstellung</h3><p class="card-p">Professionelles Logo und SEO-optimierte Texte für Ihre Website.</p><div style="margin-top:1.25rem;padding-top:1rem;border-top:1px solid var(--border);font-size:.85rem;color:var(--text-3)">ab <strong style="color:var(--text);font-size:1.1rem">150&nbsp;€</strong></div></div></div>
+        <div class="card-shell rv" data-d="2"><div class="card-core"><div class="card-icon">🖨️</div><h3 class="card-h">Print-Design</h3><p class="card-p">Flyer, Visitenkarten und Farbkonzept. Konsistentes Design für Print und Web.</p><div style="margin-top:1.25rem;padding-top:1rem;border-top:1px solid var(--border);font-size:.85rem;color:var(--text-3)">ab <strong style="color:var(--text);font-size:1.1rem">150&nbsp;€</strong></div></div></div>
+        <div class="card-shell rv" data-d="3"><div class="card-core"><div class="card-icon">📊</div><h3 class="card-h">Wettbewerbsanalyse</h3><p class="card-p">Analyse Ihrer Konkurrenz und strategische Empfehlungen für Ihre Positionierung.</p><div style="margin-top:1.25rem;padding-top:1rem;border-top:1px solid var(--border);font-size:.85rem;color:var(--text-3)">ab <strong style="color:var(--text);font-size:1.1rem">200&nbsp;€</strong></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="padding:0 0 7rem;position:relative;z-index:2">
+    <div class="wrap" style="max-width:820px">
+      <div class="section-header rv"><span class="eyebrow">FAQ</span><h2 style="margin-top:1rem">Häufige Fragen.</h2></div>
+      <div class="faq-cat rv">
+        <div class="faq-cat-title">Preise &amp; Zahlung</div>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q">Was ist im Festpreis enthalten?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Der Festpreis umfasst Konzeption, Design, Entwicklung, SEO-Grundstruktur, Impressum, Datenschutzerklärung, Kontaktformular und alle vereinbarten Unterseiten. Keine versteckten Kosten.</div></div></div>
+          <div class="faq-item"><button class="faq-q">Wie wird bezahlt?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">50% bei Auftragserteilung, 50% nach Fertigstellung. Zahlung ausschließlich per Banküberweisung.</div></div></div>
+          <div class="faq-item"><button class="faq-q">Gibt es versteckte Kosten?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Nein. Der vereinbarte Festpreis ist final. Änderungen werden separat angeboten und erst nach Ihrer Zustimmung umgesetzt.</div></div></div>
+        </div>
+      </div>
+      <div class="faq-cat rv" data-d="1">
+        <div class="faq-cat-title">Leistungen &amp; KI-Agent</div>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q">Was kann der KI-Agent?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Der KI-Agent beantwortet Fragen rund um Ihr Unternehmen, nimmt Anfragen entgegen, qualifiziert Interessenten und kann optional Termine über Google Calendar buchen. Er antwortet 24/7 automatisch.</div></div></div>
+          <div class="faq-item"><button class="faq-q">Kann ich den KI-Agenten auch ohne neue Website buchen?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Der KI-Agent ist primär als Ergänzung zur Website konzipiert. In bestimmten Fällen ist eine Integration in bestehende Websites möglich – sprechen Sie uns gerne darauf an.</div></div></div>
+        </div>
+      </div>
+      <div class="faq-cat rv" data-d="2">
+        <div class="faq-cat-title">Ablauf &amp; Start</div>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q">Wie lange dauert die Umsetzung?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">In der Regel 2 bis 3 Wochen nach Auftragserteilung und Bereitstellung aller Materialien (Texte, Fotos, Logos). Komplexere Projekte können länger dauern.</div></div></div>
+          <div class="faq-item"><button class="faq-q">Was brauche ich, um zu starten?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Zuerst ein kostenloses Kennenlerngespräch. Danach benötigen wir Texte, Ihr Logo (falls vorhanden) und Fotos. Wir führen Sie durch den gesamten Prozess.</div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-band">
+    <div class="cta-band-inner rv">
+      <span class="eyebrow">Kostenlose Analyse</span>
+      <h2>Starten Sie mit einem kostenlosen Gespräch.</h2>
+      <p>Keine Verpflichtung, kein Verkaufsgespräch. Wir schauen uns Ihre aktuelle Online-Präsenz an und geben ehrliches Feedback.</p>
+      <div class="cta-band-actions"><a href="/kostenlose-analyse" class="btn btn-primary btn-lg">Kostenlose Analyse <span class="btn-icon">→</span></a><a href="/kontakt" class="btn btn-ghost btn-lg">Direkt Kontakt aufnehmen</a></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="/" class="logo"><img src="logo-nobg.png" class="logo-mark" alt="EWD" width="36" height="36" /><span class="logo-name">Evolved Web Designs</span></a><p>Webdesign-Agentur aus Friedrichshafen. Professionelle Websites und KI-Lösungen für lokale Unternehmen am Bodensee.</p><div class="footer-socials"><a href="https://www.instagram.com/evowebdesign.de/" target="_blank" rel="noopener" class="footer-social" aria-label="Instagram"><img src="icon-instagram.png" alt="Instagram" width="16" height="16" /></a><a href="https://www.tiktok.com/@evowebdesign.de" target="_blank" rel="noopener" class="footer-social" aria-label="TikTok"><img src="icon-tiktok.png" alt="TikTok" width="16" height="16" /></a></div></div>
+      <div class="footer-col"><h4>Leistungen</h4><ul><li><a href="/leistungen">Webdesign</a></li><li><a href="/ki-agent-website">KI-Agent</a></li><li><a href="/leistungen">SEO</a></li><li><a href="/kostenlose-analyse">Kostenlose Analyse</a></li></ul></div>
+      <div class="footer-col"><h4>Unternehmen</h4><ul><li><a href="/ueber-uns">Über uns</a></li><li><a href="/projekte">Projekte</a></li><li><a href="/angebote">Angebote</a></li><li><a href="/kontakt">Kontakt</a></li></ul></div>
+      <div class="footer-col"><h4>Regionen</h4><ul><li><a href="/webdesign-friedrichshafen">Friedrichshafen</a></li><li><a href="/webdesign-ravensburg">Ravensburg</a></li><li><a href="/webdesign-konstanz">Konstanz</a></li><li><a href="/webdesign-lindau">Lindau</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Evolved Web Designs GbR · Friedrichshafen</p><nav class="footer-legal"><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></nav></div>
+  </div>
+</footer>
+<script>
+  const nav=document.getElementById('navIsland');
+  window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',window.scrollY>60),{passive:true});
+  const ham=document.getElementById('hamburger'),menu=document.getElementById('mobileMenu'),closeBtn=document.getElementById('mobileClose');
+  const toggle=o=>{ham.classList.toggle('open',o);menu.classList.toggle('open',o);ham.setAttribute('aria-expanded',String(o));document.body.style.overflow=o?'hidden':''};
+  ham.addEventListener('click',()=>toggle(!menu.classList.contains('open')));
+  closeBtn.addEventListener('click',()=>toggle(false));
+  document.addEventListener('keydown',e=>e.key==='Escape'&&toggle(false));
+  const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.rv').forEach(el=>obs.observe(el));
+  document.querySelectorAll('.faq-q').forEach(btn=>btn.addEventListener('click',()=>{
+    const item=btn.closest('.faq-item'),wasOpen=item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));
+    if(!wasOpen)item.classList.add('open');
+  }));
+</script>
+<script defer src="https://ki-agent.evowebdesign.de/widget.js" data-agent-id="ewd-main" data-primary-color="#3468F0"></script>
+</body>
+</html>

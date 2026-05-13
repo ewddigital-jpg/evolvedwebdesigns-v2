@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" /><meta http-equiv="X-Frame-Options" content="SAMEORIGIN" />
+  <title>Über uns | Webdesign-Team Friedrichshafen – Evolved Web Designs</title>
+  <meta name="description" content="Zwei Experten aus Friedrichshafen. Daniel Holman und Flavio Ioco bauen Websites für lokale Unternehmen am Bodensee – persönlich, direkt, auf Augenhöhe." />
+  <meta name="robots" content="index, follow" /><link rel="canonical" href="https://evowebdesign.de/ueber-uns" />
+  <meta property="og:title" content="Über uns | Evolved Web Designs" />
+  <meta property="og:description" content="Zwei Experten aus Friedrichshafen. Persönlich, direkt, auf Augenhöhe." />
+  <meta property="og:type" content="website" /><meta property="og:image" content="https://evowebdesign.de/logo-nobg.png" />
+  <meta property="og:url" content="https://evowebdesign.de/ueber-uns" /><meta property="og:locale" content="de_DE" />
+  <link rel="icon" href="favicon.ico" sizes="48x48" /><link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" /><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <meta name="theme-color" content="#3468F0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .team-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:3rem}
+    .team-card{background:rgba(255,255,255,.025);border:1px solid var(--border);border-radius:var(--r-xl);padding:3px}
+    .team-core{background:var(--surface);border-radius:calc(var(--r-xl) - 3px);padding:2rem;box-shadow:inset 0 1px 0 rgba(255,255,255,.055)}
+    .team-photo{width:90px;height:90px;border-radius:50%;object-fit:cover;margin-bottom:1.25rem;border:2px solid rgba(52,104,240,.3)}
+    .team-name{font-size:1.2rem;font-weight:800;margin-bottom:.2rem}
+    .team-role{font-size:.82rem;color:var(--blue);font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-bottom:.875rem}
+    .team-bio{font-size:.88rem;color:var(--text-2);line-height:1.7}
+    .values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:2.5rem}
+    @media(max-width:900px){.team-grid,.values-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<a href="#main" class="skip">Zum Inhalt springen</a>
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true">
+  <button class="mobile-close" id="mobileClose" aria-label="Schließen">✕</button>
+  <a href="/">Startseite</a><a href="/leistungen">Leistungen</a><a href="/angebote">Angebote</a><a href="/projekte">Projekte</a><a href="/ueber-uns" class="active">Über uns</a>
+  <a href="/kostenlose-analyse" class="btn btn-primary btn-lg" style="margin-top:1rem">Kostenlose Analyse →</a>
+</div>
+<div class="wa"><a href="https://wa.me/491717031722?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20Ihre%20Webdesign-Leistungen." target="_blank" rel="noopener" aria-label="WhatsApp"><img src="icon-whatsapp.png" alt="WhatsApp" width="26" height="26" /></a></div>
+<header>
+  <nav class="nav-island" id="navIsland">
+    <a href="/" class="logo"><img src="logo-nobg.png" class="logo-mark" alt="EWD" width="36" height="36" /><span class="logo-name">EWD</span></a>
+    <ul class="nav-links"><li><a href="/leistungen">Leistungen</a></li><li><a href="/angebote">Angebote</a></li><li><a href="/projekte">Projekte</a></li><li><a href="/ueber-uns" class="active">Über uns</a></li><li><a href="/kontakt">Kontakt</a></li></ul>
+    <div class="nav-cta-wrap"><a href="/kostenlose-analyse" class="btn btn-primary">Kostenlose Analyse <span class="btn-icon">→</span></a></div>
+    <button class="hamburger" id="hamburger" aria-label="Menü" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+<main id="main">
+  <div class="page-hero wrap">
+    <span class="eyebrow">Team · Friedrichshafen</span>
+    <h1>Zwei Experten.<br>Direkt am Bodensee.</h1>
+    <p>Wir sind Daniel und Flavio – keine große Agentur, kein anonymes Callcenter. Ihre Ansprechpartner vom ersten Gespräch bis zum Launch.</p>
+  </div>
+
+  <section style="padding:0 0 7rem;position:relative;z-index:2">
+    <div class="wrap" style="max-width:1000px">
+      <div class="team-grid">
+        <div class="team-card rv" data-d="1">
+          <div class="team-core">
+            <img src="daniel.png" alt="Daniel Holman" class="team-photo" width="90" height="90" loading="lazy" />
+            <div class="team-name">Daniel Holman</div>
+            <div class="team-role">SEO &amp; Web-Entwicklung</div>
+            <p class="team-bio">Technischer Kopf hinter EWD. Daniel baut die Websites, optimiert für Suchmaschinen und entwickelt die KI-Agenten. Sein Fokus: Websites, die wirklich Ergebnisse liefern, nicht nur gut aussehen.</p>
+          </div>
+        </div>
+        <div class="team-card rv" data-d="2">
+          <div class="team-core">
+            <img src="flavio.png" alt="Flavio Ioco" class="team-photo" width="90" height="90" loading="lazy" />
+            <div class="team-name">Flavio Ioco</div>
+            <div class="team-role">Marketing &amp; UX/UI Design</div>
+            <p class="team-bio">Kreativer Kopf hinter EWD. Flavio sorgt dafür, dass Ihre Website nicht nur technisch gut ist, sondern auch Ihre Kunden anspricht. Von der Konzeption bis zum finalen Design.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:0 0 7rem;position:relative;z-index:2;border-top:1px solid var(--border)">
+    <div class="wrap">
+      <div class="section-header rv" style="margin-top:7rem">
+        <span class="eyebrow">Unsere Werte</span>
+        <h2 style="margin-top:1rem">Was uns antreibt.</h2>
+      </div>
+      <div class="values-grid">
+        <div class="card-shell rv" data-d="1"><div class="card-core"><div class="card-icon">🎯</div><h3 class="card-h">Ergebnis vor Optik</h3><p class="card-p">Eine schöne Website, die keine Anfragen bringt, ist wertlos. Wir messen uns an Ihren Ergebnissen, nicht an Designpreisen.</p></div></div>
+        <div class="card-shell rv" data-d="2"><div class="card-core"><div class="card-icon">🤝</div><h3 class="card-h">Direkter Kontakt</h3><p class="card-p">Kein Ticket-System, kein Callcenter. Sie sprechen direkt mit uns – von der ersten Anfrage bis zur Fertigstellung und danach.</p></div></div>
+        <div class="card-shell rv" data-d="3"><div class="card-core"><div class="card-icon">💡</div><h3 class="card-h">Ehrliche Beratung</h3><p class="card-p">Wenn ein Projekt nicht zu uns oder zu Ihren Zielen passt, sagen wir das klar. Wir nehmen keine Aufträge an, die wir nicht gut umsetzen können.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-band">
+    <div class="cta-band-inner rv">
+      <span class="eyebrow">Kennenlernen</span>
+      <h2>Lernen Sie uns persönlich kennen.</h2>
+      <p>Kostenloses 30-minütiges Gespräch. Kein Verkaufsgespräch – wir schauen uns Ihre Situation an und geben ehrliches Feedback.</p>
+      <div class="cta-band-actions"><a href="/kostenlose-analyse" class="btn btn-primary btn-lg">Kostenlose Analyse <span class="btn-icon">→</span></a><a href="/kontakt" class="btn btn-ghost btn-lg">Direkt schreiben</a></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="/" class="logo"><img src="logo-nobg.png" class="logo-mark" alt="EWD" width="36" height="36" /><span class="logo-name">Evolved Web Designs</span></a><p>Webdesign-Agentur aus Friedrichshafen. Professionelle Websites und KI-Lösungen für lokale Unternehmen am Bodensee.</p><div class="footer-socials"><a href="https://www.instagram.com/evowebdesign.de/" target="_blank" rel="noopener" class="footer-social" aria-label="Instagram"><img src="icon-instagram.png" alt="Instagram" width="16" height="16" /></a><a href="https://www.tiktok.com/@evowebdesign.de" target="_blank" rel="noopener" class="footer-social" aria-label="TikTok"><img src="icon-tiktok.png" alt="TikTok" width="16" height="16" /></a></div></div>
+      <div class="footer-col"><h4>Leistungen</h4><ul><li><a href="/leistungen">Webdesign</a></li><li><a href="/ki-agent-website">KI-Agent</a></li><li><a href="/leistungen">SEO</a></li><li><a href="/kostenlose-analyse">Kostenlose Analyse</a></li></ul></div>
+      <div class="footer-col"><h4>Unternehmen</h4><ul><li><a href="/ueber-uns">Über uns</a></li><li><a href="/projekte">Projekte</a></li><li><a href="/angebote">Angebote</a></li><li><a href="/kontakt">Kontakt</a></li></ul></div>
+      <div class="footer-col"><h4>Regionen</h4><ul><li><a href="/webdesign-friedrichshafen">Friedrichshafen</a></li><li><a href="/webdesign-ravensburg">Ravensburg</a></li><li><a href="/webdesign-konstanz">Konstanz</a></li><li><a href="/webdesign-lindau">Lindau</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Evolved Web Designs GbR · Friedrichshafen</p><nav class="footer-legal"><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></nav></div>
+  </div>
+</footer>
+<script>
+  const nav=document.getElementById('navIsland');
+  window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',window.scrollY>60),{passive:true});
+  const ham=document.getElementById('hamburger'),menu=document.getElementById('mobileMenu'),closeBtn=document.getElementById('mobileClose');
+  const toggle=o=>{ham.classList.toggle('open',o);menu.classList.toggle('open',o);ham.setAttribute('aria-expanded',String(o));document.body.style.overflow=o?'hidden':''};
+  ham.addEventListener('click',()=>toggle(!menu.classList.contains('open')));
+  closeBtn.addEventListener('click',()=>toggle(false));
+  document.addEventListener('keydown',e=>e.key==='Escape'&&toggle(false));
+  const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.rv').forEach(el=>obs.observe(el));
+</script>
+<script defer src="https://ki-agent.evowebdesign.de/widget.js" data-agent-id="ewd-main" data-primary-color="#3468F0"></script>
+</body>
+</html>

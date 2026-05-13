@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+  <title>Webdesign Friedrichshafen | Anfragen bringen | EWD</title>
+  <meta name="description" content="Professionelle Websites für lokale Unternehmen am Bodensee. Mit optionalem KI-Agenten, der Anfragen entgegennimmt und Kunden qualifiziert. Ab 990 €." />
+  <meta name="keywords" content="Webdesign Friedrichshafen, KI Agent Website, KI-Agent Website, KI Automatisierung Bodensee, Webagentur Bodensee, Website erstellen Friedrichshafen, SEO Bodensee" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://evowebdesign.de/" />
+
+  <meta property="og:title" content="Mehr Anfragen für Ihr lokales Unternehmen – Evolved Web Designs" />
+  <meta property="og:description" content="Websites, die Anfragen bringen – mit optionalem KI-Agent für 24/7-Kundenkommunikation. Lokal, persönlich, Festpreis." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://evowebdesign.de/logo-nobg.png" />
+  <meta property="og:image:width" content="400" />
+  <meta property="og:image:height" content="400" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:image" content="https://evowebdesign.de/logo-nobg.png" />
+  <meta property="og:url" content="https://evowebdesign.de/" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:site_name" content="Evolved Web Designs" />
+
+  <link rel="icon" href="favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta name="theme-color" content="#3468F0" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": ["LocalBusiness","ProfessionalService"],
+    "@id": "https://evowebdesign.de/#org",
+    "name": "Evolved Web Designs GbR",
+    "alternateName": "EWD",
+    "description": "Webdesign-Agentur in Friedrichshafen. Websites für lokale Unternehmen am Bodensee – professionell, fair kalkuliert, mit optionalem KI-Agenten für mehr Anfragen.",
+    "url": "https://evowebdesign.de",
+    "logo": "https://evowebdesign.de/logo-nobg.png",
+    "telephone": "+491717031722",
+    "email": "kontakt@evowebdesign.de",
+    "foundingDate": "2025",
+    "priceRange": "990€ – 1.490€",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Friedrichshafen",
+      "addressRegion": "Baden-Württemberg",
+      "postalCode": "88045",
+      "addressCountry": "DE"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 47.6604, "longitude": 9.4608 },
+    "areaServed": [
+      {"@type":"City","name":"Friedrichshafen"},
+      {"@type":"City","name":"Ravensburg"},
+      {"@type":"City","name":"Konstanz"},
+      {"@type":"City","name":"Lindau"},
+      {"@type":"AdministrativeArea","name":"Bodenseekreis"}
+    ],
+    "sameAs": [
+      "https://www.instagram.com/evowebdesign.de/",
+      "https://www.tiktok.com/@evowebdesign.de"
+    ]
+  }
+]
+  </script>
+
+  <style>
+/* ── TOKENS ── */
+:root {
+  --bg:        #07090E;
+  --surface:   #0D1421;
+  --surface-2: #121C30;
+  --surface-3: #1A263C;
+
+  --blue:      #3468F0;
+  --blue-dark: #2554D6;
+  --blue-glow: rgba(52,104,240,.22);
+
+  --text:   #EEF2FC;
+  --text-2: #8CA0BF;
+  --text-3: #566780;
+
+  --border:   rgba(255,255,255,.055);
+  --border-2: rgba(255,255,255,.10);
+
+  --green: #22C55E;
+
+  --r-sm:   10px;
+  --r:      16px;
+  --r-lg:   24px;
+  --r-xl:   32px;
+  --r-pill: 100px;
+
+  --ease:    cubic-bezier(0.23,1,0.32,1);
+  --ease-io: cubic-bezier(0.77,0,0.175,1);
+
+  --z-nav:     100;
+  --z-overlay: 200;
+}
+
+/* ── BASE ── */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box }
+html { scroll-behavior:smooth }
+body {
+  font-family:'Plus Jakarta Sans', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Ambient glow */
+body::before {
+  content:'';
+  position:fixed; inset:0; pointer-events:none; z-index:0;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(52,104,240,.12) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 30% at 90% 80%, rgba(34,211,238,.05) 0%, transparent 55%);
+}
+
+/* Grain overlay */
+body::after {
+  content:'';
+  position:fixed; inset:0; pointer-events:none; z-index:1;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: .028;
+}
+
+@keyframes fadeUp   { from { opacity:0; transform:translateY(22px) } to { opacity:1; transform:translateY(0) } }
+@keyframes fadeDown { from { opacity:0; transform:translateY(-16px) } to { opacity:1; transform:translateY(0) } }
+@keyframes chatIn   { from { opacity:0; transform:translateX(-10px) } to { opacity:1; transform:translateX(0) } }
+@keyframes chatInR  { from { opacity:0; transform:translateX(10px) }  to { opacity:1; transform:translateX(0) } }
+@keyframes pulse    { 0%,100% { opacity:1 } 50% { opacity:.4 } }
+@keyframes floatY   { 0%,100% { transform:translateY(0) } 50% { transform:translateY(-8px) } }
+@keyframes spinDot  { 0%,80%,100% { transform:scale(0); opacity:.3 } 40% { transform:scale(1); opacity:1 } }
+@media (prefers-reduced-motion:reduce) { *, *::before, *::after { animation:none!important; transition:none!important } }
+
+/* ── SKIP LINK ── */
+.skip { position:absolute; left:-9999px }
+.skip:focus { left:1rem; top:1rem; z-index:9999; background:var(--surface); color:var(--text); padding:.6rem 1rem; border-radius:var(--r-sm); border:1px solid var(--border-2) }
+
+/* ── LAYOUT ── */
+main { position:relative; z-index:2 }
+.wrap { max-width:1200px; margin:0 auto; padding:0 1.5rem }
+
+/* ── TYPOGRAPHY ── */
+h2 {
+  font-size: clamp(1.9rem, 3.5vw, 2.75rem);
+  font-weight: 800; line-height: 1.15; letter-spacing: -.03em;
+  text-wrap: balance;
+}
+h3 { font-size:1.1rem; font-weight:700; line-height:1.3 }
+.eyebrow {
+  display:inline-flex; align-items:center; gap:.5rem;
+  font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.15em;
+  color: var(--blue); background: rgba(52,104,240,.1);
+  padding:.35rem .85rem; border-radius:var(--r-pill);
+  border:1px solid rgba(52,104,240,.2);
+}
+.section-header { margin-bottom:3.5rem }
+.section-header p { margin-top:.9rem; font-size:1.05rem; color:var(--text-2); max-width:52ch; line-height:1.75 }
+
+/* ── BUTTONS ── */
+.btn {
+  display:inline-flex; align-items:center; gap:.5rem;
+  padding:.8rem 1.6rem; border-radius:var(--r-pill);
+  font-family:inherit; font-weight:700; font-size:.9rem;
+  text-decoration:none; cursor:pointer; border:none;
+  transition: transform 200ms var(--ease), box-shadow 200ms var(--ease), background 200ms var(--ease);
+  position:relative; user-select:none;
+}
+.btn:active { transform:scale(.97) }
+.btn-primary { background:var(--blue); color:#fff; box-shadow:0 4px 20px var(--blue-glow) }
+.btn-primary:hover { background:var(--blue-dark); box-shadow:0 6px 30px rgba(52,104,240,.38); transform:translateY(-1px) }
+.btn-icon {
+  width:1.75rem; height:1.75rem; border-radius:50%;
+  background:rgba(255,255,255,.15);
+  display:flex; align-items:center; justify-content:center;
+  flex-shrink:0; font-size:.85rem;
+  transition:transform 200ms var(--ease);
+}
+.btn-primary:hover .btn-icon { transform:translateX(2px) translateY(-1px) }
+.btn-ghost {
+  background:rgba(255,255,255,.05); color:var(--text-2);
+  border:1px solid var(--border-2);
+}
+.btn-ghost:hover { background:rgba(255,255,255,.09); color:var(--text); border-color:rgba(255,255,255,.18) }
+.btn-lg { padding:1rem 2rem; font-size:.95rem }
+
+/* ── NAV ── */
+header {
+  position:fixed; top:0; left:0; right:0; z-index:var(--z-nav);
+  display:flex; justify-content:center;
+  padding:1.2rem 1.5rem;
+  pointer-events:none;
+  animation:fadeDown .55s var(--ease) both;
+}
+.nav-island {
+  pointer-events:all;
+  display:flex; align-items:center; gap:1.5rem;
+  width:100%; max-width:960px;
+  padding:.7rem .7rem .7rem 1.4rem;
+  background:rgba(7,9,14,.7);
+  backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px);
+  border:1px solid var(--border-2);
+  border-radius:var(--r-pill);
+  box-shadow:0 8px 40px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.07);
+  transition:background .3s, border-color .3s, box-shadow .3s;
+}
+.nav-island.scrolled {
+  background:rgba(7,9,14,.92);
+  border-color:rgba(255,255,255,.13);
+  box-shadow:0 12px 50px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.08);
+}
+.logo { display:flex; align-items:center; gap:.7rem; text-decoration:none; flex-shrink:0; transition:opacity .2s }
+.logo:hover { opacity:.8 }
+.logo-mark { height:36px; width:auto }
+.logo-name { font-size:.9rem; font-weight:800; letter-spacing:-.02em; color:var(--text) }
+.nav-links { display:flex; align-items:center; gap:.25rem; list-style:none; flex:1; justify-content:center }
+.nav-links a {
+  color:var(--text-2); text-decoration:none; font-size:.84rem; font-weight:500;
+  padding:.45rem .85rem; border-radius:var(--r-pill);
+  transition:color .18s, background .18s; white-space:nowrap;
+}
+.nav-links a:hover { color:var(--text); background:rgba(255,255,255,.06) }
+.nav-links a.active { color:var(--text); background:rgba(255,255,255,.08) }
+.nav-cta-wrap { flex-shrink:0 }
+.hamburger { display:none; flex-direction:column; gap:5px; cursor:pointer; padding:8px; border:none; background:rgba(255,255,255,.06); border-radius:var(--r-sm) }
+.hamburger span { width:20px; height:1.5px; background:var(--text-2); border-radius:2px; transition:transform .3s var(--ease), opacity .3s }
+.hamburger.open span:nth-child(1) { transform:rotate(45deg) translate(4.5px,4.5px) }
+.hamburger.open span:nth-child(2) { opacity:0 }
+.hamburger.open span:nth-child(3) { transform:rotate(-45deg) translate(4.5px,-4.5px) }
+
+/* Mobile menu */
+.mobile-menu {
+  position:fixed; inset:0; z-index:var(--z-overlay);
+  background:rgba(7,9,14,.97); backdrop-filter:blur(24px); -webkit-backdrop-filter:blur(24px);
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1.75rem;
+  opacity:0; pointer-events:none;
+  transition:opacity .35s var(--ease);
+}
+.mobile-menu.open { opacity:1; pointer-events:all }
+.mobile-menu a {
+  font-size:1.5rem; font-weight:700; color:var(--text-2); text-decoration:none; letter-spacing:-.02em;
+  opacity:0; transform:translateY(12px);
+  transition:color .2s, opacity .4s var(--ease), transform .4s var(--ease);
+}
+.mobile-menu.open a { opacity:1; transform:translateY(0) }
+.mobile-menu.open a:nth-child(1) { transition-delay:.08s }
+.mobile-menu.open a:nth-child(2) { transition-delay:.14s }
+.mobile-menu.open a:nth-child(3) { transition-delay:.20s }
+.mobile-menu.open a:nth-child(4) { transition-delay:.26s }
+.mobile-menu.open a:nth-child(5) { transition-delay:.32s }
+.mobile-menu.open a:nth-child(6) { transition-delay:.38s }
+.mobile-menu a:hover { color:var(--text) }
+.mobile-close {
+  position:absolute; top:1.5rem; right:1.5rem;
+  background:rgba(255,255,255,.06); border:1px solid var(--border); border-radius:50%;
+  width:44px; height:44px; cursor:pointer;
+  display:flex; align-items:center; justify-content:center;
+  color:var(--text-2); font-size:1.2rem;
+  transition:background .2s, color .2s;
+}
+.mobile-close:hover { background:rgba(255,255,255,.12); color:var(--text) }
+
+/* ── WHATSAPP ── */
+.wa { position:fixed; bottom:1.5rem; left:1.5rem; z-index:calc(var(--z-nav) - 1); animation:floatY 3.5s ease-in-out infinite }
+.wa a { width:52px; height:52px; border-radius:50%; background:var(--green); display:flex; align-items:center; justify-content:center; box-shadow:0 4px 20px rgba(34,197,94,.32); transition:transform .2s var(--ease); text-decoration:none }
+.wa a:hover { transform:scale(1.1) }
+.wa img { width:26px; height:26px }
+
+/* ── SCROLL REVEAL ── */
+.rv { opacity:0; transform:translateY(20px); transition:opacity 650ms var(--ease), transform 650ms var(--ease) }
+.rv.visible { opacity:1; transform:translateY(0) }
+.rv[data-d="1"] { transition-delay:80ms }
+.rv[data-d="2"] { transition-delay:160ms }
+.rv[data-d="3"] { transition-delay:240ms }
+.rv[data-d="4"] { transition-delay:320ms }
+.rv[data-d="5"] { transition-delay:400ms }
+
+/* ── HERO ── */
+.hero { min-height:100dvh; padding:9rem 1.5rem 5rem; display:flex; align-items:center; position:relative; overflow:hidden }
+.hero-grid { max-width:1200px; margin:0 auto; width:100%; display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:center }
+.hero-left { position:relative; z-index:2 }
+.hero-left .eyebrow { animation:fadeUp .6s var(--ease) .05s both }
+.hero-h1 { font-size:clamp(3rem,6.5vw,5.2rem); font-weight:800; line-height:1.05; letter-spacing:-.04em; margin:1.1rem 0 1.4rem; text-wrap:balance; animation:fadeUp .7s var(--ease) .12s both }
+.hero-h1 em { font-style:normal; color:var(--blue) }
+.hero-sub { font-size:1.05rem; color:var(--text-2); max-width:44ch; line-height:1.75; margin-bottom:2.2rem; animation:fadeUp .7s var(--ease) .2s both }
+.hero-actions { display:flex; align-items:center; gap:1rem; flex-wrap:wrap; animation:fadeUp .7s var(--ease) .28s both }
+.hero-trust { margin-top:2rem; display:flex; align-items:center; gap:.6rem; color:var(--text-3); font-size:.78rem; font-weight:500; animation:fadeUp .7s var(--ease) .36s both; flex-wrap:wrap }
+.hero-trust-dot { width:4px; height:4px; border-radius:50%; background:var(--text-3) }
+.hero-right { position:relative; z-index:2; animation:fadeUp .8s var(--ease) .18s both }
+
+/* ── HERO DEMO ── */
+.demo-wrap { position:relative; padding-top:2rem }
+.demo-badge { position:absolute; top:0; left:50%; transform:translateX(-50%); background:rgba(34,197,94,.12); border:1px solid rgba(34,197,94,.25); border-radius:var(--r-pill); padding:.3rem .9rem; font-size:.72rem; font-weight:700; color:#4ade80; display:flex; align-items:center; gap:.4rem; white-space:nowrap; z-index:2 }
+.demo-badge::before { content:''; width:7px; height:7px; border-radius:50%; background:#22c55e; animation:pulse 2s infinite }
+.demo-shell { background:rgba(255,255,255,.025); border:1px solid var(--border-2); border-radius:var(--r-xl); padding:3px; box-shadow:0 30px 80px rgba(0,0,0,.55) }
+.demo-core { background:var(--surface); border-radius:calc(var(--r-xl) - 3px); overflow:hidden; box-shadow:inset 0 1px 0 rgba(255,255,255,.065) }
+.demo-browser-bar { display:flex; align-items:center; gap:.6rem; padding:.85rem 1rem; background:var(--surface-2); border-bottom:1px solid var(--border) }
+.demo-dots { display:flex; gap:.4rem }
+.demo-dot { width:10px; height:10px; border-radius:50% }
+.demo-dot:nth-child(1) { background:#ef4444 }
+.demo-dot:nth-child(2) { background:#f59e0b }
+.demo-dot:nth-child(3) { background:#22c55e }
+.demo-url { flex:1; background:rgba(255,255,255,.05); border-radius:var(--r-sm); padding:.3rem .75rem; font-size:.72rem; color:var(--text-3); font-family:monospace }
+.demo-body { padding:1.25rem; position:relative }
+.demo-site-header { background:var(--surface-2); border-radius:var(--r-sm); padding:.75rem 1rem; margin-bottom:.875rem; display:flex; align-items:center; justify-content:space-between }
+.demo-site-logo { width:70px; height:8px; background:rgba(255,255,255,.15); border-radius:4px }
+.demo-site-nav { display:flex; gap:.5rem }
+.demo-site-nav span { width:30px; height:6px; background:rgba(255,255,255,.08); border-radius:3px }
+.demo-site-nav span:last-child { width:50px; background:var(--blue); opacity:.7 }
+.demo-site-hero { padding:.875rem; margin-bottom:.875rem }
+.demo-h1-bar { width:80%; height:14px; background:rgba(255,255,255,.18); border-radius:4px; margin-bottom:.5rem }
+.demo-h1-bar-2 { width:60%; height:14px; background:rgba(255,255,255,.12); border-radius:4px; margin-bottom:.875rem }
+.demo-sub-bars { display:flex; flex-direction:column; gap:.35rem; margin-bottom:1rem }
+.demo-sub-bar { height:7px; background:rgba(255,255,255,.07); border-radius:3px }
+.demo-sub-bar:nth-child(1) { width:90% }
+.demo-sub-bar:nth-child(2) { width:75% }
+.demo-cta-bar { display:flex; gap:.5rem }
+.demo-cta-btn { height:28px; border-radius:var(--r-pill); background:var(--blue); opacity:.8 }
+.demo-cta-btn:first-child { width:120px }
+.demo-cta-btn.ghost { background:transparent; border:1px solid var(--border-2); width:80px }
+.demo-widget { position:absolute; bottom:1.5rem; right:1.5rem; background:var(--surface-2); border:1px solid var(--border-2); border-radius:var(--r-lg); width:220px; box-shadow:0 16px 40px rgba(0,0,0,.5); overflow:hidden }
+.demo-widget-head { background:var(--blue); padding:.6rem .85rem; display:flex; align-items:center; justify-content:space-between; font-size:.72rem; font-weight:700 }
+.demo-widget-status { display:flex; align-items:center; gap:.35rem }
+.demo-widget-status::before { content:''; width:6px; height:6px; border-radius:50%; background:#22c55e; animation:pulse 2s infinite }
+.demo-msgs { padding:.625rem; display:flex; flex-direction:column; gap:.375rem }
+.demo-m { border-radius:10px; padding:.4rem .6rem; font-size:.68rem; line-height:1.4; max-width:85% }
+.demo-m.bot { background:rgba(255,255,255,.07); color:var(--text-2); animation:chatIn .4s var(--ease) both }
+.demo-m.user { background:var(--blue); color:#fff; align-self:flex-end; animation:chatInR .4s var(--ease) both }
+.demo-m:nth-child(1) { animation-delay:.6s }
+.demo-m:nth-child(2) { animation-delay:1.8s }
+.demo-m:nth-child(3) { animation-delay:3.0s }
+.demo-typing { display:flex; gap:3px; padding:.4rem .6rem; align-items:center }
+.demo-typing span { width:5px; height:5px; border-radius:50%; background:var(--text-3); animation:spinDot 1.2s ease-in-out infinite }
+.demo-typing span:nth-child(2) { animation-delay:.16s }
+.demo-typing span:nth-child(3) { animation-delay:.32s }
+
+/* ── TRUST BAR ── */
+.logos { padding:3.5rem 0; border-top:1px solid var(--border); border-bottom:1px solid var(--border); position:relative; z-index:2 }
+.logos-inner { max-width:1200px; margin:0 auto; padding:0 1.5rem; display:flex; align-items:center; gap:2rem; flex-wrap:wrap; justify-content:center }
+.logos-label { font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.14em; color:var(--text-3); flex-basis:100%; text-align:center; margin-bottom:.5rem }
+.trust-item { display:flex; align-items:center; gap:.6rem; background:rgba(255,255,255,.03); border:1px solid var(--border); border-radius:var(--r); padding:.7rem 1.2rem }
+.trust-item-icon { font-size:1.1rem }
+.trust-item-text { font-size:.82rem; font-weight:600; color:var(--text-2) }
+.trust-item-sub { font-size:.7rem; color:var(--text-3) }
+.stars { color:#f59e0b; letter-spacing:.05em; font-size:.85rem }
+
+/* ── SERVICES ── */
+.services { padding:7rem 0; position:relative; z-index:2 }
+.bento { display:grid; grid-template-columns:repeat(12,1fr); gap:1.25rem }
+.bc { background:rgba(255,255,255,.025); border:1px solid var(--border); border-radius:var(--r-xl); padding:3px; position:relative; overflow:hidden; transition:transform .3s var(--ease), box-shadow .3s var(--ease) }
+.bc:hover { transform:translateY(-3px); box-shadow:0 20px 50px rgba(0,0,0,.3) }
+.bc-core { background:var(--surface); border-radius:calc(var(--r-xl) - 3px); height:100%; padding:2rem; box-shadow:inset 0 1px 0 rgba(255,255,255,.055); display:flex; flex-direction:column }
+.bc-tag { display:inline-flex; align-items:center; gap:.4rem; font-size:.68rem; font-weight:700; text-transform:uppercase; letter-spacing:.14em; color:var(--text-3); margin-bottom:1.25rem }
+.bc-icon { width:44px; height:44px; border-radius:var(--r-sm); background:rgba(52,104,240,.1); border:1px solid rgba(52,104,240,.15); display:flex; align-items:center; justify-content:center; font-size:1.25rem; margin-bottom:1.1rem; flex-shrink:0 }
+.bc h3 { font-size:1.2rem; font-weight:700; margin-bottom:.6rem }
+.bc p { font-size:.9rem; color:var(--text-2); line-height:1.6; flex:1 }
+.bc-price { margin-top:1.5rem; padding-top:1.25rem; border-top:1px solid var(--border); display:flex; align-items:baseline; gap:.35rem }
+.bc-price-num { font-size:1.5rem; font-weight:800; color:var(--text) }
+.bc-price-label { font-size:.8rem; color:var(--text-3) }
+.bc-link { display:inline-flex; align-items:center; gap:.4rem; margin-top:1.1rem; font-size:.84rem; font-weight:600; color:var(--blue); text-decoration:none; transition:gap .2s var(--ease) }
+.bc-link:hover { gap:.7rem }
+.bc-web   { grid-column:span 7 }
+.bc-ki    { grid-column:span 5 }
+.bc-seo   { grid-column:span 4 }
+.bc-care  { grid-column:span 4 }
+.bc-print { grid-column:span 4 }
+.bc-ki .bc-core { background:linear-gradient(135deg,rgba(52,104,240,.15) 0%,rgba(14,165,233,.08) 100%) }
+.bc-ki .bc-core::before { content:''; position:absolute; inset:0; border-radius:inherit; background:radial-gradient(ellipse 70% 60% at 20% 30%,rgba(52,104,240,.18) 0%,transparent 70%); pointer-events:none }
+
+/* ── KI FEATURE ── */
+.ki-feat { padding:5rem 0 7rem; position:relative; z-index:2 }
+.ki-feat-grid { display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:center }
+.ki-visual-shell { background:rgba(255,255,255,.025); border:1px solid var(--border-2); border-radius:var(--r-xl); padding:3px; box-shadow:0 30px 80px rgba(0,0,0,.4) }
+.ki-visual-core { background:var(--surface); border-radius:calc(var(--r-xl) - 3px); padding:2rem; box-shadow:inset 0 1px 0 rgba(255,255,255,.06) }
+.ki-chat-header { display:flex; align-items:center; gap:.75rem; padding-bottom:1.25rem; border-bottom:1px solid var(--border); margin-bottom:1.25rem }
+.ki-avatar { width:38px; height:38px; border-radius:50%; background:linear-gradient(135deg,var(--blue),#22d3ee); display:flex; align-items:center; justify-content:center; font-size:.9rem; flex-shrink:0 }
+.ki-chat-name { font-weight:700; font-size:.9rem }
+.ki-chat-status { font-size:.72rem; color:#4ade80; display:flex; align-items:center; gap:.3rem }
+.ki-chat-status::before { content:''; width:6px; height:6px; border-radius:50%; background:#22c55e }
+.ki-messages { display:flex; flex-direction:column; gap:.75rem }
+.ki-msg { border-radius:var(--r); padding:.75rem 1rem; font-size:.88rem; line-height:1.55; max-width:88% }
+.ki-msg.bot { background:var(--surface-2); color:var(--text-2) }
+.ki-msg.user { background:var(--blue); color:#fff; align-self:flex-end }
+.ki-lead-alert { margin-top:1.25rem; padding:1rem; background:rgba(34,197,94,.08); border:1px solid rgba(34,197,94,.2); border-radius:var(--r); display:flex; align-items:center; gap:.75rem }
+.ki-lead-icon { font-size:1.2rem }
+.ki-lead-text strong { font-size:.85rem; font-weight:700; color:#4ade80; display:block }
+.ki-lead-text span { font-size:.78rem; color:var(--text-3) }
+.ki-feat-content .eyebrow { margin-bottom:1.25rem }
+.ki-feat-content > p { font-size:1.05rem; color:var(--text-2); line-height:1.75; margin-bottom:2.5rem }
+.ki-features { display:flex; flex-direction:column; gap:.875rem; margin-bottom:2.5rem }
+.ki-feature { display:flex; align-items:flex-start; gap:1rem; padding:1rem; border-radius:var(--r); background:rgba(255,255,255,.025); border:1px solid var(--border) }
+.ki-feature-icon { width:36px; height:36px; border-radius:var(--r-sm); background:rgba(52,104,240,.1); border:1px solid rgba(52,104,240,.15); display:flex; align-items:center; justify-content:center; font-size:.95rem; flex-shrink:0 }
+.ki-feature-text strong { font-size:.88rem; font-weight:700; display:block; margin-bottom:.2rem }
+.ki-feature-text span { font-size:.8rem; color:var(--text-2) }
+
+/* ── PRICING ── */
+.pricing { padding:7rem 0; position:relative; z-index:2 }
+.pricing-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; margin-top:3.5rem }
+.pc-shell { background:rgba(255,255,255,.025); border:1px solid var(--border); border-radius:var(--r-xl); padding:3px; position:relative; transition:transform .3s var(--ease), box-shadow .3s var(--ease) }
+.pc-shell:hover { transform:translateY(-4px); box-shadow:0 24px 60px rgba(0,0,0,.35) }
+.pc-shell.featured { border-color:rgba(52,104,240,.4); box-shadow:0 0 0 1px rgba(52,104,240,.2), 0 20px 60px rgba(52,104,240,.15) }
+.pc-badge { position:absolute; top:-.625rem; left:50%; transform:translateX(-50%); background:var(--blue); color:#fff; font-size:.68rem; font-weight:700; text-transform:uppercase; letter-spacing:.1em; padding:.3rem .9rem; border-radius:var(--r-pill); white-space:nowrap; z-index:2 }
+.pc-core { background:var(--surface); border-radius:calc(var(--r-xl) - 3px); padding:2rem; height:100%; display:flex; flex-direction:column; box-shadow:inset 0 1px 0 rgba(255,255,255,.055) }
+.pc-shell.featured .pc-core { background:linear-gradient(160deg,rgba(52,104,240,.1) 0%,var(--surface) 50%) }
+.pc-name { font-size:.78rem; font-weight:700; text-transform:uppercase; letter-spacing:.12em; color:var(--text-3); margin-bottom:.875rem }
+.pc-price { display:flex; align-items:baseline; gap:.35rem; margin-bottom:.25rem }
+.pc-price-num { font-size:2.4rem; font-weight:800; letter-spacing:-.04em }
+.pc-price-label { font-size:.85rem; color:var(--text-3) }
+.pc-desc { font-size:.85rem; color:var(--text-2); margin-bottom:1.5rem; min-height:2.8rem; line-height:1.55 }
+.pc-features { list-style:none; display:flex; flex-direction:column; gap:.625rem; margin-bottom:2rem; flex:1 }
+.pc-features li { display:flex; align-items:flex-start; gap:.6rem; font-size:.85rem; color:var(--text-2) }
+.pc-features li::before { content:'✓'; color:var(--blue); font-weight:700; flex-shrink:0; margin-top:.05rem }
+.pc-features li.muted::before { color:var(--text-3) }
+.pc-features li.muted { color:var(--text-3) }
+.pc-cta { width:100%; justify-content:center }
+
+/* ── PROCESS ── */
+.process { padding:7rem 0; position:relative; z-index:2 }
+.process-steps { display:grid; grid-template-columns:repeat(4,1fr); gap:1.5rem; margin-top:3.5rem; position:relative }
+.process-steps::before { content:''; position:absolute; top:2rem; left:calc(25% / 2); right:calc(25% / 2); height:1px; background:var(--border-2); z-index:0 }
+.step { position:relative; z-index:1; text-align:center }
+.step-num { width:60px; height:60px; border-radius:50%; background:rgba(255,255,255,.025); border:1px solid var(--border-2); display:flex; align-items:center; justify-content:center; font-size:1.1rem; font-weight:800; color:var(--blue); margin:0 auto 1.25rem; box-shadow:inset 0 1px 0 rgba(255,255,255,.06); transition:background .3s, border-color .3s, box-shadow .3s }
+.step:hover .step-num { background:rgba(52,104,240,.12); border-color:rgba(52,104,240,.3); box-shadow:0 0 20px rgba(52,104,240,.2), inset 0 1px 0 rgba(255,255,255,.08) }
+.step h3 { font-size:.95rem; font-weight:700; margin-bottom:.5rem }
+.step p { font-size:.82rem; color:var(--text-2); line-height:1.65 }
+
+/* ── REVIEWS ── */
+.reviews { padding:5rem 0 7rem; position:relative; z-index:2 }
+.reviews-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.25rem; margin-top:2.5rem }
+.review-card { background:rgba(255,255,255,.025); border:1px solid var(--border); border-radius:var(--r-xl); padding:3px }
+.review-core { background:var(--surface); border-radius:calc(var(--r-xl) - 3px); padding:1.75rem; box-shadow:inset 0 1px 0 rgba(255,255,255,.05) }
+.review-stars { margin-bottom:1rem; font-size:.9rem; color:#f59e0b }
+.review-text { font-size:.9rem; color:var(--text-2); line-height:1.7; margin-bottom:1.25rem; font-style:italic }
+.review-author { display:flex; align-items:center; gap:.75rem }
+.review-avatar { width:38px; height:38px; border-radius:50%; background:linear-gradient(135deg,var(--surface-3),var(--surface-2)); display:flex; align-items:center; justify-content:center; font-size:.8rem; font-weight:700; color:var(--text-2); flex-shrink:0 }
+.review-name { font-size:.85rem; font-weight:700 }
+.review-company { font-size:.75rem; color:var(--text-3) }
+
+/* ── CTA BAND ── */
+.cta-band { padding:7rem 1.5rem; position:relative; z-index:2; overflow:hidden }
+.cta-band-inner { max-width:900px; margin:0 auto; background:rgba(255,255,255,.028); border:1px solid var(--border-2); border-radius:var(--r-xl); padding:4rem; text-align:center; position:relative; overflow:hidden; box-shadow:inset 0 1px 0 rgba(255,255,255,.07) }
+.cta-band-inner::before { content:''; position:absolute; inset:0; pointer-events:none; background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(52,104,240,.12) 0%,transparent 70%) }
+.cta-band-inner .eyebrow { margin-bottom:1.25rem }
+.cta-band-inner h2 { font-size:clamp(2rem,4vw,3rem); margin-bottom:1rem; position:relative }
+.cta-band-inner p { font-size:1.05rem; color:var(--text-2); max-width:50ch; margin:0 auto 2.5rem; position:relative }
+.cta-band-actions { display:flex; align-items:center; gap:1rem; justify-content:center; flex-wrap:wrap; position:relative }
+
+/* ── FOOTER ── */
+footer { border-top:1px solid var(--border); padding:4rem 0 2rem; position:relative; z-index:2 }
+.footer-grid { display:grid; grid-template-columns:1.6fr 1fr 1fr 1fr; gap:3rem; margin-bottom:3rem }
+.footer-brand .logo { margin-bottom:1rem }
+.footer-brand p { font-size:.85rem; color:var(--text-3); line-height:1.65; max-width:30ch }
+.footer-socials { display:flex; gap:.75rem; margin-top:1.25rem }
+.footer-social { width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,.05); border:1px solid var(--border); display:flex; align-items:center; justify-content:center; transition:background .2s, border-color .2s }
+.footer-social:hover { background:rgba(255,255,255,.1); border-color:var(--border-2) }
+.footer-social img { width:16px; height:16px }
+.footer-col h4 { font-size:.78rem; font-weight:700; text-transform:uppercase; letter-spacing:.14em; color:var(--text-3); margin-bottom:1.1rem }
+.footer-col ul { list-style:none; display:flex; flex-direction:column; gap:.625rem }
+.footer-col a { color:var(--text-2); text-decoration:none; font-size:.85rem; transition:color .18s }
+.footer-col a:hover { color:var(--text) }
+.footer-bottom { padding-top:1.5rem; border-top:1px solid var(--border); display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem }
+.footer-bottom p { font-size:.78rem; color:var(--text-3) }
+.footer-legal { display:flex; gap:1.5rem }
+.footer-legal a { color:var(--text-3); text-decoration:none; font-size:.78rem; transition:color .18s }
+.footer-legal a:hover { color:var(--text-2) }
+
+/* ── RESPONSIVE ── */
+@media (max-width:1024px) {
+  .bento { grid-template-columns:repeat(6,1fr) }
+  .bc-web, .bc-ki { grid-column:span 6 }
+  .bc-seo, .bc-care, .bc-print { grid-column:span 3 }
+  .footer-grid { grid-template-columns:1fr 1fr }
+}
+@media (max-width:900px) {
+  .hero-grid { grid-template-columns:1fr; gap:3rem }
+  .hero-right { display:none }
+  .ki-feat-grid { grid-template-columns:1fr }
+  .ki-feat-visual { order:-1 }
+  .pricing-grid { grid-template-columns:1fr }
+  .process-steps { grid-template-columns:1fr 1fr; gap:2rem }
+  .process-steps::before { display:none }
+  .reviews-grid { grid-template-columns:1fr }
+}
+@media (max-width:700px) {
+  .nav-links, .nav-cta-wrap { display:none }
+  .hamburger { display:flex }
+  .hero { padding:7rem 1.5rem 4rem }
+  .hero-h1 { font-size:clamp(2.4rem,10vw,3.8rem) }
+  .bento { grid-template-columns:1fr }
+  .bc-web, .bc-ki, .bc-seo, .bc-care, .bc-print { grid-column:span 1 }
+  .process-steps { grid-template-columns:1fr }
+  .services, .ki-feat, .pricing, .process, .reviews { padding:5rem 0 }
+  .cta-band-inner { padding:2.5rem 1.5rem }
+  .footer-grid { grid-template-columns:1fr }
+}
+  </style>
+</head>
+<body>
+
+<a href="#main" class="skip">Zum Inhalt springen</a>
+
+<!-- Mobile menu overlay -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Hauptnavigation">
+  <button class="mobile-close" id="mobileClose" aria-label="Menü schließen">✕</button>
+  <a href="/">Startseite</a>
+  <a href="/leistungen">Leistungen</a>
+  <a href="/angebote">Angebote</a>
+  <a href="/projekte">Projekte</a>
+  <a href="/ueber-uns">Über uns</a>
+  <a href="/kostenlose-analyse" class="btn btn-primary btn-lg" style="margin-top:1rem">Kostenlose Analyse →</a>
+</div>
+
+<!-- WhatsApp float -->
+<div class="wa">
+  <a href="https://wa.me/491717031722?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20Ihre%20Webdesign-Leistungen."
+     target="_blank" rel="noopener" aria-label="Auf WhatsApp schreiben">
+    <img src="icon-whatsapp.png" alt="WhatsApp" width="26" height="26" />
+  </a>
+</div>
+
+<!-- Navigation -->
+<header>
+  <nav class="nav-island" id="navIsland">
+    <a href="/" class="logo" aria-label="Evolved Web Designs – Startseite">
+      <img src="logo-nobg.png" class="logo-mark" alt="EWD Logo" width="36" height="36" />
+      <span class="logo-name">EWD</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/leistungen">Leistungen</a></li>
+      <li><a href="/angebote">Angebote</a></li>
+      <li><a href="/projekte">Projekte</a></li>
+      <li><a href="/ueber-uns">Über uns</a></li>
+      <li><a href="/kontakt">Kontakt</a></li>
+    </ul>
+    <div class="nav-cta-wrap">
+      <a href="/kostenlose-analyse" class="btn btn-primary">
+        Kostenlose Analyse
+        <span class="btn-icon">→</span>
+      </a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menü öffnen" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-left">
+        <span class="eyebrow">Webdesign · Friedrichshafen · Bodensee</span>
+        <h1 class="hero-h1">
+          Websites,<br>
+          die <em>Anfragen</em><br>
+          bringen.
+        </h1>
+        <p class="hero-sub">
+          Für Handwerker, Dienstleister und lokale Unternehmen am Bodensee.
+          Mit optionalem KI-Agenten für 24/7-Anfragen. Ab&nbsp;990&nbsp;€ Festpreis.
+        </p>
+        <div class="hero-actions">
+          <a href="/kostenlose-analyse" class="btn btn-primary btn-lg">
+            Kostenlose Analyse
+            <span class="btn-icon">→</span>
+          </a>
+          <a href="/angebote" class="btn btn-ghost btn-lg">Preise ansehen</a>
+        </div>
+        <div class="hero-trust">
+          <span>Keine Bindung</span>
+          <span class="hero-trust-dot"></span>
+          <span>Persönliches Gespräch</span>
+          <span class="hero-trust-dot"></span>
+          <span>Festpreis</span>
+        </div>
+      </div>
+
+      <div class="hero-right" aria-hidden="true">
+        <div class="demo-wrap">
+          <div class="demo-badge">KI-Agent aktiv · 24/7 verfügbar</div>
+          <div class="demo-shell">
+            <div class="demo-core">
+              <div class="demo-browser-bar">
+                <div class="demo-dots">
+                  <span class="demo-dot"></span>
+                  <span class="demo-dot"></span>
+                  <span class="demo-dot"></span>
+                </div>
+                <div class="demo-url">evowebdesign.de/ihr-unternehmen</div>
+              </div>
+              <div class="demo-body">
+                <div class="demo-site-header">
+                  <div class="demo-site-logo"></div>
+                  <div class="demo-site-nav">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div class="demo-site-hero">
+                  <div class="demo-h1-bar"></div>
+                  <div class="demo-h1-bar-2"></div>
+                  <div class="demo-sub-bars">
+                    <div class="demo-sub-bar"></div>
+                    <div class="demo-sub-bar"></div>
+                  </div>
+                  <div class="demo-cta-bar">
+                    <div class="demo-cta-btn"></div>
+                    <div class="demo-cta-btn ghost"></div>
+                  </div>
+                </div>
+                <div class="demo-widget">
+                  <div class="demo-widget-head">
+                    <div class="demo-widget-status">KI-Agent</div>
+                    <span style="opacity:.6">✕</span>
+                  </div>
+                  <div class="demo-msgs">
+                    <div class="demo-m bot">Guten Tag! Wie kann ich helfen?</div>
+                    <div class="demo-m user">Termin anfragen</div>
+                    <div class="demo-m bot">Super. Wann passt es Ihnen?</div>
+                  </div>
+                  <div class="demo-typing">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <div class="logos rv">
+    <div class="logos-inner">
+      <p class="logos-label">Vertrauen von lokalen Unternehmen am Bodensee</p>
+      <div class="trust-item">
+        <span class="trust-item-icon">🏢</span>
+        <div>
+          <div class="trust-item-text">KK Gebäudereinigung</div>
+          <div class="trust-item-sub">Friedrichshafen · kkreinigung.com</div>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-item-icon">⭐</span>
+        <div>
+          <div class="trust-item-text stars">★★★★★</div>
+          <div class="trust-item-sub">Google-Bewertungen</div>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-item-icon">📍</span>
+        <div>
+          <div class="trust-item-text">Bodenseeregion</div>
+          <div class="trust-item-sub">Friedrichshafen · Ravensburg · Konstanz</div>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-item-icon">🤝</span>
+        <div>
+          <div class="trust-item-text">Persönlich betreut</div>
+          <div class="trust-item-sub">Direkt, ohne Ticket-System</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services">
+    <div class="wrap">
+      <div class="section-header rv">
+        <span class="eyebrow">Was wir machen</span>
+        <h2 style="margin-top:1rem">Drei Leistungen.<br>Klar fokussiert.</h2>
+        <p>Wir bauen keine Websites auf Vorrat. Jedes Projekt wird persönlich betreut – von der ersten Skizze bis zum Launch.</p>
+      </div>
+
+      <div class="bento">
+
+        <div class="bc bc-web rv" data-d="1">
+          <div class="bc-core">
+            <div class="bc-icon">🌐</div>
+            <h3>Webdesign</h3>
+            <p>Schnelle, mobiloptimierte Website, die Besucher in Anfragen verwandelt. Kein Baukasten, kein Template – individuell gebaut, auf Ihre Zielgruppe abgestimmt. Inklusive SEO-Grundstruktur, Impressum und Datenschutz.</p>
+            <div class="bc-price">
+              <span class="bc-price-num">990&nbsp;€</span>
+              <span class="bc-price-label">einmalig</span>
+            </div>
+            <a href="/leistungen" class="bc-link">Mehr erfahren →</a>
+          </div>
+        </div>
+
+        <div class="bc bc-ki rv" data-d="2">
+          <div class="bc-core">
+            <div class="bc-tag">KI-Automatisierung</div>
+            <div class="bc-icon">🤖</div>
+            <h3>KI-Agent</h3>
+            <p>Ihr digitaler Mitarbeiter. Beantwortet Fragen, qualifiziert Anfragen und bucht Termine – auch nachts, auch am Wochenende. Direkt in Ihre Website integriert.</p>
+            <div class="bc-price">
+              <span class="bc-price-num">590&nbsp;€</span>
+              <span class="bc-price-label">Zusatz zur Website</span>
+            </div>
+            <a href="/ki-agent-website" class="bc-link">Zur KI-Agent Seite →</a>
+          </div>
+        </div>
+
+        <div class="bc bc-seo rv" data-d="1">
+          <div class="bc-core">
+            <div class="bc-icon">🔍</div>
+            <h3>SEO Optimierung</h3>
+            <p>Gefunden werden in Ihrer Region. Wir optimieren Ihre Website für lokale Suchanfragen in der Bodenseeregion.</p>
+            <a href="/leistungen" class="bc-link">Details →</a>
+          </div>
+        </div>
+
+        <div class="bc bc-care rv" data-d="2">
+          <div class="bc-core">
+            <div class="bc-icon">🛡️</div>
+            <h3>Betreuung</h3>
+            <p>Hosting, Pflege, Aktualisierungen. Ihre Website läuft stabil. Monatlich kündbar, kein Jahresvertrag.</p>
+            <div class="bc-price">
+              <span class="bc-price-num">79&nbsp;€</span>
+              <span class="bc-price-label">/Monat</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bc bc-print rv" data-d="3">
+          <div class="bc-core">
+            <div class="bc-icon">🎨</div>
+            <h3>Print &amp; Markenauftritt</h3>
+            <p>Logo, Visitenkarten, Flyer – alles aus einer Hand. Konsistentes Design für Print und Web, damit Ihr Unternehmen überall professionell wirkt.</p>
+            <a href="/angebote" class="bc-link">Zu den Extras →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- KI FEATURE SECTION -->
+  <section class="ki-feat">
+    <div class="wrap">
+      <div class="ki-feat-grid">
+
+        <div class="ki-feat-visual rv">
+          <div class="ki-visual-shell">
+            <div class="ki-visual-core">
+              <div class="ki-chat-header">
+                <div class="ki-avatar">🤖</div>
+                <div>
+                  <div class="ki-chat-name">KI-Agent · Ihr Unternehmen</div>
+                  <div class="ki-chat-status">Online – antwortet sofort</div>
+                </div>
+              </div>
+              <div class="ki-messages">
+                <div class="ki-msg bot">Guten Tag! Ich bin der digitale Assistent von Muster GmbH. Wie kann ich Ihnen helfen?</div>
+                <div class="ki-msg user">Ich brauche ein Angebot für eine neue Website.</div>
+                <div class="ki-msg bot">Sehr gerne! Ich leite Ihre Anfrage ans Team weiter. Darf ich kurz Ihren Namen und Ihre Telefonnummer notieren?</div>
+              </div>
+              <div class="ki-lead-alert">
+                <span class="ki-lead-icon">📥</span>
+                <div class="ki-lead-text">
+                  <strong>Neue Anfrage eingegangen</strong>
+                  <span>Sofort weitergeleitet ans Team</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ki-feat-content rv" data-d="1">
+          <span class="eyebrow">KI-Automatisierung</span>
+          <h2 style="margin-top:1.1rem">Ihr Unternehmen antwortet auch um 23:00 Uhr.</h2>
+          <p>Ein KI-Agent übernimmt die erste Kommunikation mit Interessenten. Rund um die Uhr, auf Ihrer Website, in Ihrem Stil. Keine verpassten Anfragen mehr.</p>
+          <div class="ki-features">
+            <div class="ki-feature">
+              <div class="ki-feature-icon">⚡</div>
+              <div class="ki-feature-text">
+                <strong>Sofortantwort – immer</strong>
+                <span>Interessenten bekommen innerhalb von Sekunden eine Antwort, egal wann sie fragen.</span>
+              </div>
+            </div>
+            <div class="ki-feature">
+              <div class="ki-feature-icon">📋</div>
+              <div class="ki-feature-text">
+                <strong>Qualifizierte Leads</strong>
+                <span>Der KI-Agent filtert, fragt nach und leitet nur echte Interessenten weiter.</span>
+              </div>
+            </div>
+            <div class="ki-feature">
+              <div class="ki-feature-icon">📅</div>
+              <div class="ki-feature-text">
+                <strong>Terminbuchung direkt</strong>
+                <span>Optional mit Google Calendar verbunden – Kunden buchen sich selbst einen Termin.</span>
+              </div>
+            </div>
+          </div>
+          <a href="/ki-agent-website" class="btn btn-primary btn-lg">
+            KI-Agent entdecken
+            <span class="btn-icon">→</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing">
+    <div class="wrap">
+      <div class="section-header rv">
+        <span class="eyebrow">Festpreise</span>
+        <h2 style="margin-top:1rem">Klare Preise.<br>Keine Überraschungen.</h2>
+        <p>Alle Pakete sind Festpreise – kein Stundensatz, keine versteckten Kosten, kein Jahresvertrag für die Betreuung.</p>
+      </div>
+
+      <div class="pricing-grid">
+
+        <div class="pc-shell rv" data-d="1">
+          <div class="pc-core">
+            <div class="pc-name">Website</div>
+            <div class="pc-price">
+              <span class="pc-price-num">990&nbsp;€</span>
+              <span class="pc-price-label">einmalig</span>
+            </div>
+            <p class="pc-desc">Professionelle Website für lokale Unternehmen. Fertig in 2–3 Wochen.</p>
+            <ul class="pc-features">
+              <li>Bis zu 5 Unterseiten</li>
+              <li>Mobiloptimiert &amp; schnell</li>
+              <li>SEO-Grundstruktur</li>
+              <li>Kontaktformular</li>
+              <li>Impressum &amp; Datenschutz</li>
+              <li>1 Monat kostenloser Support</li>
+            </ul>
+            <a href="/kostenlose-analyse" class="btn btn-ghost pc-cta">Jetzt anfragen</a>
+          </div>
+        </div>
+
+        <div class="pc-shell featured rv" data-d="2">
+          <div class="pc-badge">Empfohlen</div>
+          <div class="pc-core">
+            <div class="pc-name">Website + KI-Agent</div>
+            <div class="pc-price">
+              <span class="pc-price-num">1.490&nbsp;€</span>
+              <span class="pc-price-label">einmalig</span>
+            </div>
+            <p class="pc-desc">Website plus KI-Agent für automatisierte Kundenanfragen, 24/7.</p>
+            <ul class="pc-features">
+              <li>Alles aus dem Website-Paket</li>
+              <li>KI-Agent auf der Website</li>
+              <li>Automatische Lead-Qualifizierung</li>
+              <li>Terminbuchung optional</li>
+              <li>WhatsApp-Weiterleitung</li>
+              <li>3 Monate kostenloser Support</li>
+            </ul>
+            <a href="/kostenlose-analyse" class="btn btn-primary pc-cta">
+              Jetzt anfragen
+              <span class="btn-icon">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="pc-shell rv" data-d="3">
+          <div class="pc-core">
+            <div class="pc-name">Betreuung &amp; Pflege</div>
+            <div class="pc-price">
+              <span class="pc-price-num">79&nbsp;€</span>
+              <span class="pc-price-label">/Monat</span>
+            </div>
+            <p class="pc-desc">Hosting, Updates und Wartung. Monatlich kündbar, kein Jahresvertrag.</p>
+            <ul class="pc-features">
+              <li>Managed Hosting</li>
+              <li>SSL-Zertifikat inklusive</li>
+              <li>Regelmäßige Backups</li>
+              <li>Content-Aktualisierungen</li>
+              <li>Technischer Support</li>
+              <li class="muted">Kein Jahresvertrag</li>
+            </ul>
+            <a href="/kostenlose-analyse" class="btn btn-ghost pc-cta">Jetzt anfragen</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process">
+    <div class="wrap">
+      <div class="section-header rv">
+        <span class="eyebrow">Ablauf</span>
+        <h2 style="margin-top:1rem">Von Null zur fertigen<br>Website in 4 Schritten.</h2>
+      </div>
+      <div class="process-steps">
+        <div class="step rv" data-d="1">
+          <div class="step-num">1</div>
+          <h3>Kennenlernen</h3>
+          <p>Kostenloses 30-minütiges Gespräch. Wir analysieren Ihre aktuelle Situation und besprechen, was Sie brauchen.</p>
+        </div>
+        <div class="step rv" data-d="2">
+          <div class="step-num">2</div>
+          <h3>Konzept &amp; Design</h3>
+          <p>Wir erstellen einen Entwurf, der zu Ihrem Unternehmen passt. Feedback-Runden inklusive.</p>
+        </div>
+        <div class="step rv" data-d="3">
+          <div class="step-num">3</div>
+          <h3>Entwicklung &amp; SEO</h3>
+          <p>Umsetzung, mobile Optimierung, Ladezeiten, SEO-Grundstruktur. Alles in 2–3 Wochen.</p>
+        </div>
+        <div class="step rv" data-d="4">
+          <div class="step-num">4</div>
+          <h3>Launch &amp; Betreuung</h3>
+          <p>Ihre Website geht live. Wir bleiben ansprechbar – kein Ticket-System, kein Callcenter.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews">
+    <div class="wrap">
+      <div class="section-header rv">
+        <span class="eyebrow">Kundenstimmen</span>
+        <h2 style="margin-top:1rem">Was unsere Kunden sagen.</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card rv" data-d="1">
+          <div class="review-core">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Endlich eine Website, über die wir wirklich Anfragen bekommen. Die Zusammenarbeit war unkompliziert und das Ergebnis übertrifft unsere Erwartungen."</p>
+            <div class="review-author">
+              <div class="review-avatar">KK</div>
+              <div>
+                <div class="review-name">KK Gebäudereinigung</div>
+                <div class="review-company">Friedrichshafen</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card rv" data-d="2">
+          <div class="review-core">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Der KI-Agent beantwortet Kundenanfragen auch abends und am Wochenende. Seitdem verpassen wir keine Anfrage mehr – das ist unbezahlbar."</p>
+            <div class="review-author">
+              <div class="review-avatar">LH</div>
+              <div>
+                <div class="review-name">Handwerksbetrieb Bodensee</div>
+                <div class="review-company">Ravensburg</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card rv" data-d="3">
+          <div class="review-core">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Fester Preis, schnelle Lieferung, persönliche Betreuung. Genau das, was wir gesucht haben. Kein Vergleich zu den großen Agenturen."</p>
+            <div class="review-author">
+              <div class="review-avatar">DB</div>
+              <div>
+                <div class="review-name">Dienstleister Bodensee</div>
+                <div class="review-company">Konstanz</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <div class="cta-band">
+    <div class="cta-band-inner rv">
+      <span class="eyebrow">Kostenlose Analyse</span>
+      <h2>Bereit für eine Website,<br>die Anfragen bringt?</h2>
+      <p>Vereinbaren Sie ein kostenloses 30-minütiges Gespräch. Wir analysieren Ihre aktuelle Online-Präsenz und zeigen konkrete Verbesserungsmöglichkeiten.</p>
+      <div class="cta-band-actions">
+        <a href="/kostenlose-analyse" class="btn btn-primary btn-lg">
+          Kostenlose Analyse starten
+          <span class="btn-icon">→</span>
+        </a>
+        <a href="/kontakt" class="btn btn-ghost btn-lg">Oder direkt anfragen</a>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="logo" aria-label="EWD Startseite">
+          <img src="logo-nobg.png" class="logo-mark" alt="EWD Logo" width="36" height="36" />
+          <span class="logo-name">Evolved Web Designs</span>
+        </a>
+        <p>Webdesign-Agentur aus Friedrichshafen. Professionelle Websites und KI-Lösungen für lokale Unternehmen am Bodensee.</p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/evowebdesign.de/" target="_blank" rel="noopener" class="footer-social" aria-label="Instagram">
+            <img src="icon-instagram.png" alt="Instagram" width="16" height="16" />
+          </a>
+          <a href="https://www.tiktok.com/@evowebdesign.de" target="_blank" rel="noopener" class="footer-social" aria-label="TikTok">
+            <img src="icon-tiktok.png" alt="TikTok" width="16" height="16" />
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Leistungen</h4>
+        <ul>
+          <li><a href="/leistungen">Webdesign</a></li>
+          <li><a href="/ki-agent-website">KI-Agent</a></li>
+          <li><a href="/leistungen">SEO Optimierung</a></li>
+          <li><a href="/kostenlose-analyse">Kostenlose Analyse</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Unternehmen</h4>
+        <ul>
+          <li><a href="/ueber-uns">Über uns</a></li>
+          <li><a href="/projekte">Projekte</a></li>
+          <li><a href="/angebote">Angebote</a></li>
+          <li><a href="/kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Regionen</h4>
+        <ul>
+          <li><a href="/webdesign-friedrichshafen">Friedrichshafen</a></li>
+          <li><a href="/webdesign-ravensburg">Ravensburg</a></li>
+          <li><a href="/webdesign-konstanz">Konstanz</a></li>
+          <li><a href="/webdesign-lindau">Lindau</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Evolved Web Designs GbR · Friedrichshafen</p>
+      <nav class="footer-legal" aria-label="Rechtliches">
+        <a href="/impressum">Impressum</a>
+        <a href="/datenschutz">Datenschutz</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('navIsland');
+  window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 60), { passive:true });
+
+  const ham = document.getElementById('hamburger');
+  const menu = document.getElementById('mobileMenu');
+  const closeBtn = document.getElementById('mobileClose');
+  const toggle = open => {
+    ham.classList.toggle('open', open);
+    menu.classList.toggle('open', open);
+    ham.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+  ham.addEventListener('click', () => toggle(!menu.classList.contains('open')));
+  closeBtn.addEventListener('click', () => toggle(false));
+  document.addEventListener('keydown', e => e.key === 'Escape' && toggle(false));
+
+  const obs = new IntersectionObserver(
+    entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } }),
+    { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
+  );
+  document.querySelectorAll('.rv').forEach(el => obs.observe(el));
+</script>
+
+<!-- KI-Agent Widget -->
+<script defer src="https://ki-agent.evowebdesign.de/widget.js"
+  data-agent-id="ewd-main"
+  data-primary-color="#3468F0"
+  data-greeting="Hallo! Ich bin der KI-Agent von Evolved Web Designs. Wie kann ich Ihnen helfen?">
+</script>
+
+</body>
+</html>
