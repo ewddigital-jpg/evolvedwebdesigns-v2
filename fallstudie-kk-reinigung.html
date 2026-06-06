@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fallstudie KK Reinigung | Webdesign Friedrichshafen – Evolved Web Designs</title>
+  <meta name="description" content="Wie wir kkreinigung.com von einer kaum lesbaren Platzhalterseite zu einer professionellen, SEO-optimierten und mobilfreundlichen Website umgebaut haben." />
+  <meta name="robots" content="index, follow" /><link rel="canonical" href="https://evowebdesign.de/fallstudie-kk-reinigung" />
+  <meta property="og:title" content="Fallstudie: KK Reinigung Friedrichshafen | EWD" />
+  <meta property="og:description" content="Von unsichtbar zu professionell: Redesign, Mobile-Optimierung und GEO/SEO für kkreinigung.com." />
+  <meta property="og:type" content="website" /><meta property="og:image" content="https://evowebdesign.de/case-kk-after-desktop.png" />
+  <meta property="og:url" content="https://evowebdesign.de/fallstudie-kk-reinigung" /><meta property="og:locale" content="de_DE" />
+  <link rel="icon" href="favicon.ico" sizes="48x48" /><link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" /><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <meta name="theme-color" content="#3468F0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* ── Case Study Page Styles ── */
+    .case-hero { padding: 7rem 0 4rem; text-align: center; }
+    .case-hero h1 { font-size: clamp(2.4rem, 5vw, 3.75rem); font-weight: 800; line-height: 1.1; letter-spacing: -.035em; margin: 1rem 0 1.25rem; }
+    .case-hero h1 em { font-style: italic; color: var(--blue); }
+    .case-hero p { font-size: 1.1rem; color: var(--text-2); max-width: 54ch; margin: 0 auto 2.5rem; line-height: 1.75; }
+
+    .case-tags { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; margin-bottom: 3rem; }
+    .case-tag { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; padding: .3rem .85rem; border-radius: var(--r-pill); border: 1px solid var(--border-2); color: var(--text-2); }
+
+    /* ── Meta bar ── */
+    .case-meta { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: var(--r-lg); overflow: hidden; margin-bottom: 5rem; }
+    .case-meta-item { background: var(--surface); padding: 1.5rem 2rem; }
+    .case-meta-label { font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .14em; color: var(--text-3); margin-bottom: .35rem; }
+    .case-meta-value { font-size: 1rem; font-weight: 700; color: var(--text); }
+
+    /* ── Section ── */
+    .case-section { padding: 5rem 0; }
+    .case-section + .case-section { border-top: 1px solid var(--border); }
+    .case-section-label { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .15em; color: var(--blue); margin-bottom: 1rem; display: block; }
+    .case-section h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; margin-bottom: 1rem; letter-spacing: -.025em; }
+    .case-section p { color: var(--text-2); line-height: 1.8; max-width: 60ch; }
+
+    /* ── Before/After screenshots ── */
+    .ba-screens { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 3rem; }
+    .ba-screen-card { border-radius: var(--r-xl); overflow: hidden; border: 1px solid var(--border); background: var(--surface-2); }
+    .ba-screen-label { padding: .75rem 1.25rem; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; border-bottom: 1px solid var(--border); }
+    .ba-screen-label.before { color: #ef4444; }
+    .ba-screen-label.after  { color: var(--green); }
+    .ba-screen-card img { width: 100%; display: block; height: 280px; object-fit: cover; object-position: top center; }
+
+    /* ── Mobile comparison ── */
+    .mobile-compare { display: flex; justify-content: center; gap: 2rem; margin-top: 3rem; flex-wrap: wrap; }
+    .mobile-card { width: 200px; border-radius: var(--r-xl); overflow: hidden; border: 1px solid var(--border); background: var(--surface-2); }
+    .mobile-card img { width: 100%; display: block; }
+    .mobile-card-label { padding: .6rem 1rem; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; text-align: center; border-top: 1px solid var(--border); }
+    .mobile-card-label.before { color: #ef4444; }
+    .mobile-card-label.after  { color: var(--green); }
+
+    /* ── Deliverables ── */
+    .deliverables { display: grid; grid-template-columns: repeat(2,1fr); gap: 1rem; margin-top: 2.5rem; }
+    .deliverable { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-lg); padding: 1.25rem 1.5rem; display: flex; gap: 1rem; align-items: flex-start; }
+    .deliverable-icon { width: 2rem; height: 2rem; border-radius: var(--r-sm); background: rgba(52,104,240,.12); border: 1px solid rgba(52,104,240,.2); display: flex; align-items: center; justify-content: center; font-size: 1rem; flex-shrink: 0; margin-top: .1rem; }
+    .deliverable h3 { font-size: .9rem; font-weight: 700; margin-bottom: .2rem; }
+    .deliverable p { font-size: .82rem; color: var(--text-2); line-height: 1.55; }
+
+    /* ── Cleaning results ── */
+    .results-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 1rem; margin-top: 2.5rem; }
+    .result-pair { border-radius: var(--r-lg); overflow: hidden; border: 1px solid var(--border); background: var(--surface); }
+    .result-pair-imgs { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: var(--border); }
+    .result-pair-img-wrap { position: relative; }
+    .result-pair-img-wrap img { width: 100%; height: 160px; object-fit: cover; object-position: center; display: block; }
+    .result-pair-badge { position: absolute; top: 8px; left: 8px; font-size: .6rem; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; padding: .25rem .6rem; border-radius: var(--r-pill); }
+    .result-pair-badge.before { background: rgba(239,68,68,.85); color: #fff; }
+    .result-pair-badge.after  { background: rgba(34,197,94,.85); color: #fff; }
+    .result-pair-caption { padding: .75rem 1rem; font-size: .78rem; color: var(--text-2); text-align: center; }
+
+    /* ── Stats ── */
+    .case-stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: var(--r-lg); overflow: hidden; margin-top: 2.5rem; }
+    .case-stat { background: var(--surface); padding: 1.75rem 1.5rem; text-align: center; }
+    .case-stat-num { font-size: 2rem; font-weight: 800; color: var(--blue); letter-spacing: -.04em; margin-bottom: .25rem; }
+    .case-stat-label { font-size: .78rem; color: var(--text-2); line-height: 1.45; }
+
+    @media (max-width: 768px) {
+      .ba-screens { grid-template-columns: 1fr; }
+      .deliverables { grid-template-columns: 1fr; }
+      .results-grid { grid-template-columns: 1fr; }
+      .case-meta { grid-template-columns: 1fr; }
+      .case-meta-item { border-bottom: 1px solid var(--border); }
+      .case-meta-item:last-child { border-bottom: none; }
+      .case-stats { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 480px) {
+      .mobile-card { width: 160px; }
+      .case-stats { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<a href="#main" class="skip">Zum Inhalt springen</a>
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true">
+  <button class="mobile-close" id="mobileClose" aria-label="Schließen">✕</button>
+  <a href="/">Startseite</a><a href="/leistungen">Leistungen</a><a href="/angebote">Angebote</a><a href="/projekte" class="active">Projekte</a><a href="/ueber-uns">Über uns</a>
+  <a href="/kostenlose-analyse" class="btn btn-primary btn-lg" style="margin-top:1rem">Kostenlose Analyse →</a>
+</div>
+<div class="wa"><a href="https://wa.me/491717031722?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20Ihre%20Webdesign-Leistungen." target="_blank" rel="noopener" aria-label="WhatsApp"><img src="icon-whatsapp.png" alt="WhatsApp" width="26" height="26" /></a></div>
+<header>
+  <nav class="nav-island" id="navIsland">
+    <a href="/" class="logo"><img src="logo-nobg.png" class="logo-mark" alt="EWD" width="36" height="36" /><span class="logo-name">EWD</span></a>
+    <ul class="nav-links"><li><a href="/leistungen">Leistungen</a></li><li><a href="/angebote">Angebote</a></li><li><a href="/projekte" class="active">Projekte</a></li><li><a href="/ueber-uns">Über uns</a></li><li><a href="/kontakt">Kontakt</a></li></ul>
+    <div class="nav-cta-wrap"><a href="/kostenlose-analyse" class="btn btn-primary">Kostenlose Analyse <span class="btn-icon">→</span></a></div>
+    <button class="hamburger" id="hamburger" aria-label="Menü" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ── Hero ── -->
+  <div class="wrap">
+    <div class="case-hero rv">
+      <a href="/projekte" style="font-size:.82rem;color:var(--text-3);text-decoration:none;display:inline-flex;align-items:center;gap:.35rem;margin-bottom:2rem">← Alle Projekte</a>
+      <span class="eyebrow">Fallstudie · Webdesign · 2026</span>
+      <h1>Von unsichtbar<br>zu <em>professionell.</em></h1>
+      <p>Wie wir kkreinigung.com von einer kaum lesbaren Platzhalterseite zu einer professionellen, mobilfreundlichen und KI-sichtbaren Website umgebaut haben.</p>
+      <div class="case-tags">
+        <span class="case-tag">Website-Redesign</span>
+        <span class="case-tag">Mobile-Optimierung</span>
+        <span class="case-tag">SEO</span>
+        <span class="case-tag">GEO / AI-Sichtbarkeit</span>
+        <span class="case-tag">KI-Agent</span>
+        <span class="case-tag">Vorher/Nachher</span>
+      </div>
+    </div>
+
+    <!-- ── Meta bar ── -->
+    <div class="case-meta rv">
+      <div class="case-meta-item">
+        <div class="case-meta-label">Kunde</div>
+        <div class="case-meta-value">K.K. Reinigung, Friedrichshafen</div>
+      </div>
+      <div class="case-meta-item">
+        <div class="case-meta-label">Branche</div>
+        <div class="case-meta-value">Gewerbliche Gebäudereinigung</div>
+      </div>
+      <div class="case-meta-item">
+        <div class="case-meta-label">Live-URL</div>
+        <div class="case-meta-value"><a href="https://kkreinigung.com" target="_blank" rel="noopener" style="color:var(--blue);text-decoration:none">kkreinigung.com →</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Before/After Desktop ── -->
+  <section class="case-section">
+    <div class="wrap">
+      <span class="case-section-label">Vorher / Nachher</span>
+      <h2>Desktop-Vergleich</h2>
+      <p>Die alte Seite hatte kaum lesbaren Text auf einem weißen Hintergrund ohne Struktur, Inhalt oder klare Handlungsaufforderung. Die neue Version kommuniziert sofort Vertrauen und Kompetenz.</p>
+      <div class="ba-screens">
+        <div class="ba-screen-card rv" data-d="1">
+          <div class="ba-screen-label before">✕ Vorher — Februar 2026</div>
+          <img src="case-kk-before-desktop.png" alt="kkreinigung.com alte Version Desktop" width="1280" height="280" loading="lazy">
+        </div>
+        <div class="ba-screen-card rv" data-d="2">
+          <div class="ba-screen-label after">✓ Nachher — Juni 2026</div>
+          <img src="case-kk-after-desktop.png" alt="kkreinigung.com neue Version Desktop" width="1280" height="280" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Mobile comparison -->
+      <div class="mobile-compare" style="margin-top:3rem">
+        <div class="mobile-card rv" data-d="1">
+          <img src="case-kk-before-mobile.png" alt="Alte Mobile-Version" width="390" height="500" loading="lazy">
+          <div class="mobile-card-label before">✕ Vorher</div>
+        </div>
+        <div class="mobile-card rv" data-d="2">
+          <img src="case-kk-after-mobile.png" alt="Neue Mobile-Version" width="390" height="500" loading="lazy">
+          <div class="mobile-card-label after">✓ Nachher</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Was wir gemacht haben ── -->
+  <section class="case-section">
+    <div class="wrap">
+      <span class="case-section-label">Leistungsumfang</span>
+      <h2>Was wir umgesetzt haben</h2>
+      <p>Ein vollständiges Redesign mit Fokus auf Conversion, Mobile-Erlebnis und Sichtbarkeit in klassischen sowie KI-basierten Suchmaschinen.</p>
+
+      <div class="deliverables">
+        <div class="deliverable rv" data-d="1">
+          <div class="deliverable-icon">🎨</div>
+          <div>
+            <h3>Komplettes Hero-Redesign</h3>
+            <p>Unreliable Unsplash-Bild entfernt, auf sauberes Einspaltenlayout umgebaut. Klare H1, CTA-Buttons und Trust-Badges direkt sichtbar.</p>
+          </div>
+        </div>
+        <div class="deliverable rv" data-d="2">
+          <div class="deliverable-icon">📱</div>
+          <div>
+            <h3>Mobile-Fixes</h3>
+            <p>Burger-Menü in die rechte Ecke, WhatsApp und KI-Bot auf gleiche Höhe, Trust-Bar-Overflow behoben.</p>
+          </div>
+        </div>
+        <div class="deliverable rv" data-d="1">
+          <div class="deliverable-icon">🤖</div>
+          <div>
+            <h3>GEO / KI-Sichtbarkeit</h3>
+            <p>robots.txt für GPTBot, ClaudeBot und PerplexityBot explizit geöffnet. Neue llms.txt mit strukturierten Entitätsdaten für ChatGPT, Perplexity und Claude.</p>
+          </div>
+        </div>
+        <div class="deliverable rv" data-d="2">
+          <div class="deliverable-icon">🔍</div>
+          <div>
+            <h3>SEO-Bereinigung</h3>
+            <p>Alle Gedankenstriche (18 HTML-Dateien) entfernt und korrekt ersetzt. Titel-Tags auf "|"-Trennzeichen umgestellt. Numeric ranges auf "bis" umgeschrieben.</p>
+          </div>
+        </div>
+        <div class="deliverable rv" data-d="1">
+          <div class="deliverable-icon">📸</div>
+          <div>
+            <h3>Selbst gehostete Referenzbilder</h3>
+            <p>Echte Vorher/Nachher-Fotos aus der Praxis optimiert (800px, ~85 KB/Bild) und selbst gehostet. Keine externen URLs, kein Cookie-Consent nötig.</p>
+          </div>
+        </div>
+        <div class="deliverable rv" data-d="2">
+          <div class="deliverable-icon">⚡</div>
+          <div>
+            <h3>Performance</h3>
+            <p>CSS Cache-Busting, tote GSAP-Animationen entfernt, lazyloading auf allen neuen Bildern. Gradient-Background als klares visuelles Signal optimiert.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="case-stats rv">
+        <div class="case-stat">
+          <div class="case-stat-num">18</div>
+          <div class="case-stat-label">HTML-Dateien bereinigt<br>(Gedankenstriche entfernt)</div>
+        </div>
+        <div class="case-stat">
+          <div class="case-stat-num">5</div>
+          <div class="case-stat-label">KI-Crawler explizit<br>zugelassen (robots.txt)</div>
+        </div>
+        <div class="case-stat">
+          <div class="case-stat-num">100%</div>
+          <div class="case-stat-label">Selbst gehostete Bilder<br>keine externen Abhängigkeiten</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Reinigungsergebnisse ── -->
+  <section class="case-section">
+    <div class="wrap">
+      <span class="case-section-label">Echte Referenzbilder</span>
+      <h2>Reinigungsergebnisse</h2>
+      <p>Echte Vorher/Nachher-Fotos aus der täglichen Arbeit von K.K. Reinigung. Direkt in die Website eingebaut, selbst gehostet, kein Unsplash-Stock.</p>
+
+      <div class="results-grid">
+        <div class="result-pair rv" data-d="1">
+          <div class="result-pair-imgs">
+            <div class="result-pair-img-wrap">
+              <img src="case-kk-reinigung-1.jpg" alt="Sanitärbereich vor der Reinigung" width="800" height="1067" loading="lazy">
+              <span class="result-pair-badge before">Vorher</span>
+            </div>
+            <div class="result-pair-img-wrap">
+              <img src="case-kk-reinigung-2.jpg" alt="Sanitärbereich nach der Reinigung" width="800" height="1067" loading="lazy">
+              <span class="result-pair-badge after">Nachher</span>
+            </div>
+          </div>
+          <div class="result-pair-caption">Sanitärbereich, Einsatz 1</div>
+        </div>
+        <div class="result-pair rv" data-d="2">
+          <div class="result-pair-imgs">
+            <div class="result-pair-img-wrap">
+              <img src="case-kk-reinigung-3.jpg" alt="Sanitärbereich vor der Reinigung" width="800" height="1067" loading="lazy">
+              <span class="result-pair-badge before">Vorher</span>
+            </div>
+            <div class="result-pair-img-wrap">
+              <img src="case-kk-reinigung-4.jpg" alt="Sanitärbereich nach der Reinigung" width="800" height="1067" loading="lazy">
+              <span class="result-pair-badge after">Nachher</span>
+            </div>
+          </div>
+          <div class="result-pair-caption">Sanitärbereich, Einsatz 2</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <div class="cta-band" style="margin-top:0">
+    <div class="cta-band-inner rv">
+      <span class="eyebrow">Ihr Projekt</span>
+      <h2>Soll Ihre Website auch so aussehen?</h2>
+      <p>Wir zeigen Ihnen kostenlos, was an Ihrer aktuellen Website nicht funktioniert und wie wir es besser machen. Unverbindlich, konkret, am selben Tag.</p>
+      <div class="cta-band-actions">
+        <a href="/kostenlose-analyse" class="btn btn-primary btn-lg">Kostenlose Analyse <span class="btn-icon">→</span></a>
+        <a href="/projekte" class="btn btn-ghost btn-lg">Alle Projekte</a>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="/" class="logo"><img src="logo-nobg.png" class="logo-mark" alt="EWD" width="36" height="36" /><span class="logo-name">Evolved Web Designs</span></a><p>Webdesign-Agentur aus Friedrichshafen. Professionelle Websites und KI-Lösungen für lokale Unternehmen am Bodensee.</p><div class="footer-socials"><a href="https://www.instagram.com/evowebdesign.de/" target="_blank" rel="noopener" class="footer-social" aria-label="Instagram"><img src="icon-instagram.png" alt="Instagram" width="16" height="16" /></a><a href="https://www.tiktok.com/@evowebdesign.de" target="_blank" rel="noopener" class="footer-social" aria-label="TikTok"><img src="icon-tiktok.png" alt="TikTok" width="16" height="16" /></a></div></div>
+      <div class="footer-col"><h4>Leistungen</h4><ul><li><a href="/leistungen">Webdesign</a></li><li><a href="/ki-agent-website">KI-Agent</a></li><li><a href="/leistungen">SEO</a></li><li><a href="/kostenlose-analyse">Kostenlose Analyse</a></li></ul></div>
+      <div class="footer-col"><h4>Unternehmen</h4><ul><li><a href="/ueber-uns">Über uns</a></li><li><a href="/projekte">Projekte</a></li><li><a href="/angebote">Angebote</a></li><li><a href="/kontakt">Kontakt</a></li></ul></div>
+      <div class="footer-col"><h4>Regionen</h4><ul><li><a href="/webdesign-friedrichshafen">Friedrichshafen</a></li><li><a href="/webdesign-ravensburg">Ravensburg</a></li><li><a href="/webdesign-konstanz">Konstanz</a></li><li><a href="/webdesign-lindau">Lindau</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Evolved Web Designs GbR · Friedrichshafen</p><nav class="footer-legal"><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></nav></div>
+  </div>
+</footer>
+
+<script>
+  const nav=document.getElementById('navIsland');
+  window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',window.scrollY>60),{passive:true});
+  const ham=document.getElementById('hamburger'),menu=document.getElementById('mobileMenu'),closeBtn=document.getElementById('mobileClose');
+  const toggle=o=>{ham.classList.toggle('open',o);menu.classList.toggle('open',o);ham.setAttribute('aria-expanded',String(o));document.body.style.overflow=o?'hidden':''};
+  ham.addEventListener('click',()=>toggle(!menu.classList.contains('open')));
+  closeBtn.addEventListener('click',()=>toggle(false));
+  document.addEventListener('keydown',e=>e.key==='Escape'&&toggle(false));
+  const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.rv').forEach(el=>obs.observe(el));
+</script>
+<script defer src="https://ki-agent.evowebdesign.de/widget.js" data-agent-id="ewd-main" data-primary-color="#3468F0"></script>
+</body>
+</html>
