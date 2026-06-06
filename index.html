@@ -290,7 +290,7 @@ header {
 .rv[data-d="5"] { transition-delay:400ms }
 
 /* ── HERO ── */
-.hero { padding:9rem 1.5rem 7rem; display:flex; align-items:center; position:relative; overflow:hidden }
+.hero { padding:9rem 1.5rem 3rem; display:flex; align-items:center; position:relative; overflow:hidden }
 .hero-grid { max-width:1200px; margin:0 auto; width:100%; display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:center }
 .hero-left { position:relative; z-index:2 }
 .hero-left .eyebrow { animation:fadeUp .6s var(--ease) .05s both }
@@ -349,7 +349,7 @@ header {
 .demo-typing span:nth-child(3) { animation-delay:.32s }
 
 /* ── TRUST BAR ── */
-.logos { padding:3.5rem 0; border-top:1px solid var(--border); border-bottom:1px solid var(--border); position:relative; z-index:2 }
+.logos { padding:2rem 0; border-top:1px solid var(--border); border-bottom:1px solid var(--border); position:relative; z-index:2 }
 .logos-inner { max-width:1200px; margin:0 auto; padding:0 1.5rem; display:flex; align-items:center; gap:2rem; flex-wrap:wrap; justify-content:center }
 .logos-label { font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.14em; color:var(--text-3); flex-basis:100%; text-align:center; margin-bottom:.5rem }
 .trust-item { display:flex; align-items:center; gap:.6rem; background:rgba(255,255,255,.03); border:1px solid var(--border); border-radius:var(--r); padding:.7rem 1.2rem }
@@ -359,7 +359,7 @@ header {
 .stars { color:#f59e0b; letter-spacing:.05em; font-size:.85rem }
 
 /* ── SERVICES ── */
-.services { padding:7rem 0; position:relative; z-index:2 }
+.services { padding:4rem 0; position:relative; z-index:2 }
 .bento { display:grid; grid-template-columns:repeat(12,1fr); gap:1.25rem }
 .bc { background:rgba(255,255,255,.025); border:1px solid var(--border); border-radius:var(--r-xl); padding:3px; position:relative; overflow:hidden; transition:transform .3s var(--ease), box-shadow .3s var(--ease) }
 .bc:hover { transform:translateY(-3px); box-shadow:0 20px 50px rgba(0,0,0,.3) }
@@ -498,12 +498,13 @@ footer { border-top:1px solid var(--border); padding:4rem 0 2rem; position:relat
 @media (max-width:700px) {
   .nav-links, .nav-cta-wrap { display:none }
   .hamburger { display:flex }
-  .hero { padding:7rem 1.5rem 4rem }
+  .hero { padding:6rem 1.5rem 2.5rem }
   .hero-h1 { font-size:clamp(2.4rem,10vw,3.8rem) }
+  .logos { padding:1.5rem 0 }
   .bento { grid-template-columns:1fr }
   .bc-web, .bc-ki, .bc-seo, .bc-care, .bc-print { grid-column:span 1 }
   .process-steps { grid-template-columns:1fr }
-  .services, .ki-feat, .pricing, .process, .reviews { padding:5rem 0 }
+  .services, .ki-feat, .pricing, .process, .reviews { padding:3.5rem 0 }
   .cta-band-inner { padding:2.5rem 1.5rem }
   .footer-grid { grid-template-columns:1fr }
 }
